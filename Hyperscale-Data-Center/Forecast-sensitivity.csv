@@ -1,7 +1,9 @@
-Period,Assumption,EAC_USDm
-Update 01,Remaining work at budget,120.148
-Update 01,Current cost efficiency,122.259
-Update 01,Cost and schedule efficiency,122.446
-Update 02,Remaining work at budget,120.348
-Update 02,Current cost efficiency,123.209
-Update 02,Cost and schedule efficiency,125.71
+Period,Assumption,Formula,EAC_USDm
+Update 01,Remaining work at budget,AC + (BAC - EV),120.148
+Update 01,Current cost efficiency (primary),BAC / CPI,122.259
+Update 01,"CPI/SPI - workbook, full BAC",BAC / (CPI * SPI),122.459
+Update 01,CPI/SPI - remaining-work sensitivity,AC + (BAC - EV) / (CPI * SPI),122.446
+Update 02,Remaining work at budget,AC + (BAC - EV),120.348
+Update 02,Current cost efficiency (primary),BAC / CPI,123.209
+Update 02,"CPI/SPI - workbook, full BAC",BAC / (CPI * SPI),126.014
+Update 02,CPI/SPI - remaining-work sensitivity,AC + (BAC - EV) / (CPI * SPI),125.71

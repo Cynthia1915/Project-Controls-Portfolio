@@ -1,4 +1,5 @@
 Scenario,Intervention_Type,Activity_or_Interface,Change,Hours,Comment
+Recovery A,Remaining duration only,EXC-020,Reduction,-24,Shoring remaining duration 152 to 128 working hours
 Recovery A,Duration compression,EXC-030,Reduction,-16,Excavation basement 1
 Recovery A,Duration compression,EXC-040,Reduction,-16,Excavation basement 2 and dewatering
 Recovery A,Duration compression,TST-020,Reduction,-24,Integrated MEP functional testing

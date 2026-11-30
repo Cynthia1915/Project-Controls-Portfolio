@@ -13,7 +13,7 @@
 
 1. **Executive Overview** — baseline, update, recovery finish dates, modeled delay recovery and conditional management recommendation.
 2. **Schedule Performance** — completed/in-progress/not-started activity counts, percentages and nonpositive-float screening.
-3. **Recovery Analysis** — four duration reductions for Recovery A; three FS-to-SS replacements and an added handover link for Recovery B.
+3. **Recovery Analysis** — four target-duration cuts and one remaining-only shoring reduction for Recovery A; three FS-to-SS replacements and an added handover link for Recovery B.
 4. **Risks & Decisions** — qualitative decision matrix, risks and approval gates.
 
 ### Data products

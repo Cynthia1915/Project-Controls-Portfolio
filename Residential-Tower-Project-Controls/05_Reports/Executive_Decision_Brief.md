@@ -3,7 +3,7 @@
 **Final schedule attribution.** Recovery A shortens four target durations by 80 working hours in total. It also cuts remaining shoring work on EXC-020 from 152 to 128 hours. On the common six-day calendar the five remaining-duration edits reproduce all 265 early finishes, including 255 advances. The shoring assumption requires a field basis before authorization. If shoring remains at 152 hours, A models May 19 under the same propagation assumptions. B models May 18. Validate shoring before treating A as faster.
 
 
-**Decision requested:** Authorize detailed feasibility and cost validation of Recovery A as the preferred *candidate* schedule, while retaining Recovery B as a conditional resequencing option.
+**Decision requested:** Validate and price both options. Recovery A leads by two calendar days only if the fifth adjustment, a 24-working-hour reduction in remaining shoring duration, can be supported. Otherwise the four-edit A case finishes one day after B.
 
 ## 1. Position at update
 
@@ -20,17 +20,17 @@
 | Modeled finish | 16 May 2028 | 18 May 2028 |
 | Calendar days recovered | 15 | 13 |
 | Residual delay | 3 | 5 |
-| Primary intervention | Shorter durations for 4 activities | 3 FS handoffs changed to SS overlap plus 1 added FS dependency |
+| Primary intervention | Four target-duration cuts totaling 80 working hours, plus 24 working hours of remaining duration on EXC-020 | 3 FS handoffs changed to SS overlap plus 1 added FS dependency |
 | Unchanged | Relationship set | Activity durations |
 | Key uncertainty | Resources, productivity and acceleration cost | Safe sequencing, workface and handover interfaces |
 
-**Relative benefit:** A forecasts completion 2 calendar days earlier than B. The difference does not establish A's commercial or operational superiority.
+**Relative benefit:** A forecasts completion two calendar days earlier than B with the shoring adjustment. Holding EXC-020 at 152 remaining hours moves A to 19 May, one day behind B. The difference does not establish A's commercial or operational superiority.
 
 ## 3. Management recommendation
 
 **Gate 1 — validate schedule:** Confirm calendars, constraints, update data date, logic integrity, longest path and key milestone drivers in Primavera P6. Verify that the modeled finish changes are reproducible from the source schedule.
 
-**Gate 2 — validate resources and construction methods:** For Recovery A, request crew/equipment plans, cycle-time assumptions, workface availability and inspection/curing constraints for EXC-030, EXC-040, TST-020 and TST-050. For Recovery B, prepare method statements for each overlapping predecessor/successor interface.
+**Gate 2 — validate resources and construction methods:** For Recovery A, request crew/equipment plans, cycle-time assumptions, workface availability and inspection/curing constraints for EXC-030, EXC-040, TST-020 and TST-050. For EXC-020, reconcile remaining shoring quantities and crew and equipment availability, then verify the production rate, inspections and hold points used to justify the change from 152 to 128 hours. At constant remaining quantity, the change requires 18.75% higher output per working hour. For Recovery B, prepare method statements for each overlapping predecessor/successor interface.
 
 **Gate 3 — quantify trade-offs:** Build time–cost and risk comparisons; evaluate overtime, additional shifts, congestion, rework risk and quality/safety exposure. Do not calculate acceleration cost or ROI from absent inputs.
 

@@ -64,8 +64,17 @@ def dc_analysis():
         for k,v in dict(CPI=cpi,SPI=spi,CV=ev-ac,SV=ev-pv,Primary_EAC=eac,Primary_ETC=eac-ac,Primary_VAC=bac-eac).items():
             comparisons.append(dict(period=period,metric=k,source="recalculation",calculated=v,reported=s[k],delta=v-s[k],tolerance=.00001 if k in ("CPI","SPI") else 1))
         trends.append(dict(Period=period,CPI=round(cpi,4),SPI=round(spi,4),EAC_USDm=round(eac/1e6,3),ETC_USDm=round((eac-ac)/1e6,3),RFS=str(s["Forecast_Finish"].date())))
-        for label,v in [("Remaining work at budget",ac+bac-ev),("Current cost efficiency",eac),("Cost and schedule efficiency",ac+(bac-ev)/(cpi*spi))]:
-            forecasts.append(dict(Period=period,Assumption=label,EAC_USDm=round(v/1e6,3)))
+        scenarios = [
+            ("Remaining work at budget", "AC + (BAC - EV)", ac + bac - ev),
+            ("Current cost efficiency (primary)", "BAC / CPI", eac),
+            ("CPI/SPI - workbook, full BAC", "BAC / (CPI * SPI)", bac / (cpi * spi)),
+            ("CPI/SPI - remaining-work sensitivity", "AC + (BAC - EV) / (CPI * SPI)", ac + (bac - ev) / (cpi * spi)),
+        ]
+        for label, formula, value in scenarios:
+            forecasts.append(dict(Period=period, Assumption=label, Formula=formula, EAC_USDm=round(value / 1e6, 3)))
+        workbook_combined = s["EAC_CPI_SPI"]
+        combined = bac / (cpi * spi)
+        comparisons.append(dict(period=period, metric="EAC_CPI_SPI", source="workbook formula recalculation", calculated=combined, reported=workbook_combined, delta=combined-workbook_combined, tolerance=1))
     for row in comparisons:
         row["result"]="PASS" if abs(row["delta"])<=row["tolerance"] else "REVIEW"
     save(dc,"KPI-reconciliation.csv",comparisons)
@@ -77,7 +86,7 @@ def dc_analysis():
     dashboard(dc,"Data center performance review","February 2026 reporting cycle. Review transformer procurement and energization interfaces before commissioning. Confirm the latest supplier dates and trace their effect on readiness for service in P6.",[
         ("Performance by data date",table(trends)+"<p>External modeled cost data. CPI and SPI use aggregated earned value divided by actual cost and planned value respectively. The July 19 forecast is four calendar days beyond the July 15 baseline in both periods.</p>"),
         ("Forecast over the USD 120M budget",bars([dict(Period=r["Period"],Overrun=round(r["EAC_USDm"]-120,3)) for r in trends],"Period","Overrun","USD million")),
-        ("Cost forecast sensitivity",table(forecasts)+"<p>Budget is USD 120 million. The primary forecast carries current cost efficiency into remaining work. These scenarios measure exposure to assumptions, not forecast probabilities.</p>"),
+        ("Cost forecast sensitivity",table(forecasts)+"<p>Budget is USD 120 million. The primary forecast carries current cost efficiency into remaining work. The workbook CPI/SPI formula applies both indices to the full BAC. The remaining-work sensitivity preserves incurred AC and applies both indices only to unearned budget. The two variants illustrate different assumptions. Neither assigns a probability. <a href='Forecast-sensitivity.csv'>Download the scenario formulas and outputs</a>.</p>"),
         ("Schedule exposure",table(drivers) if drivers else "<p>No nonpositive float rows.</p>"),
         ("Early warnings and action","<p>Both performance indices fell below 1 and declined in February. Cost control should reconcile accruals and remaining-work estimates by WBS before the next forecast. Planning should validate the driving path to RFS-040 and review lag assumptions at design release and integrated testing. Nonpositive float counts identify screening priorities, not causal risk contributions.</p>"),
         ("Workbook coverage","<p>Update 02 labels 712 activity AC sources available and 96 missing. Missing records contribute zero to the submitted numeric total. Update 01 has no populated AC source-status field. Confirm package completeness before interpreting the forecast as cost assurance.</p>"),
@@ -112,11 +121,13 @@ def tower_analysis():
     save(out,"Activity-movement.csv",movement)
     delays=sorted([r for r in movement if r["comparison"]=="BL01 to UPD01" and r["shift_calendar_days"]>0],key=lambda r:-r["shift_calendar_days"])[:5]
     productivity=[]
-    for row in changes:
-        old=float(row["Update_Duration_Hours"])
-        new=float(row["Recovery_Duration_Hours"])
-        if new>0:
-            productivity.append(dict(Activity=row["Activity_ID"],Hours_before=old,Hours_after=new,Required_output_increase_pct=round(100*(old/new-1),1)))
+    for code, before in sorted(tasks["RES-TWR-UPD01"].items()):
+        after = tasks["RES-TWR-REC-A"][code]
+        old = float(before["remain_drtn_hr_cnt"] or 0)
+        new = float(after["remain_drtn_hr_cnt"] or 0)
+        if 0 < new < old:
+            basis = "Remaining only" if before["target_drtn_hr_cnt"] == after["target_drtn_hr_cnt"] else "Target and remaining"
+            productivity.append(dict(Activity=code, Duration_basis=basis, Hours_before=old, Hours_after=new, Required_output_increase_pct=round(100*(old/new-1),2)))
     save(out,"Productivity.csv",productivity)
     dashboard(tower,"Residential tower recovery decision","An 18-day finish variance requires a choice between compression and overlap. Investigate A first, subject to field validation of the five remaining-duration reductions. If shoring remains at 152 hours, A models May 19 under the same propagation assumptions. B models May 18. Validate shoring before treating A as faster. Assess B with the commissioning team.",[
         ("Residual delay against baseline",bars(summary,"Scenario","Delay_vs_Baseline_Calendar_Days","calendar days")),("Forecast comparison",table(summary)),("Activity-level delays",table(delays) if delays else "No positive shifts."),

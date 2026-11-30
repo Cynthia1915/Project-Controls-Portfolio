@@ -54,6 +54,8 @@ The modeled PV time-phasing and progress assumptions are simplifications; the ca
 
 Forecast scenarios (including CPI-based and combined performance-index assumptions) are **illustrative**, not certified cost-to-complete estimates. Each scenario should state its formula and applicability. Schedule forecast movement should be checked against P6 update evidence rather than inferred from SPI alone.
 
+The combined CPI/SPI comparison uses two intentionally different formulas. The workbook applies both indices to the full budget at completion, EAC = BAC / (CPI ? SPI). The dashboard also compares a remaining-work sensitivity, EAC = AC + (BAC ? EV) / (CPI ? SPI), which preserves actual cost to date and applies the indices only to remaining budgeted work. February results are USD 126.014M and USD 125.710M, respectively. The primary CPI-based EAC is USD 123.209M. The workbook combined result is checked against the direct recalculation and both formulas are identified in the [forecast CSV](../Forecast-sensitivity.csv).
+
 Management focus includes design-release interfaces, long-lead transformer procurement, electrical energization, integrated systems testing and handover readiness.
 
 ## 5. Reporting architecture

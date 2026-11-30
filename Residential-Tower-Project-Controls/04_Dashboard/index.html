@@ -64,7 +64,7 @@ body{font-family:Arial,Helvetica,sans-serif}
 <div class="barrow" data-scenario="b"><span>Recovery B</span><div class="track"><div class="fill amber" style="width:27.78%"></div></div><b>5 d</b></div>
 <p><strong>Decision signal:</strong> Recovery A models a finish two days earlier than Recovery B. This does not establish which option is cheaper, safer or feasible.</p>
 </div>
-<div class="panel"><h2>Management assessment</h2><p><strong>Preferred candidate for review:</strong> Recovery A</p><p>Duration compression is confined to four planned durations and does not introduce new dependency links.</p><div class="note"><strong>Verification hold:</strong> 255 activity early-finish dates move earlier in Recovery A. Reconcile P6 scheduling settings, constraints, calendars and the driving path before approval.</div></div>
+<div class="panel"><h2>Management assessment</h2><p><strong>Preferred candidate for review:</strong> Recovery A</p><p>Four planned durations and one remaining-only shoring duration are reduced. Dependency links are unchanged.</p><div class="note"><strong>Verification hold:</strong> 255 activity early-finish dates move earlier in Recovery A. Reconcile P6 scheduling settings, constraints, calendars and the driving path before approval.</div></div>
 </div>
 <div class="panel" style="margin-top:16px"><h2>Scenario comparison</h2><div class="scroll"><table><thead><tr><th>Scenario</th><th>Finish</th><th>Delay vs baseline</th><th>Recovered vs update</th><th>Activities</th><th>Relationships</th></tr></thead><tbody>
 <tr><td>Baseline</td><td>13 May 2028</td><td>0 d</td><td>—</td><td>265</td><td>362</td></tr>
@@ -91,11 +91,12 @@ body{font-family:Arial,Helvetica,sans-serif}
 <div class="metrics"><div class="metric"><span>Recovery A modeled improvement</span><strong>15 days</strong><em>83.3% of original delay</em></div><div class="metric"><span>Recovery A compressed tasks</span><strong>4</strong><em>80 total activity-hours reduced</em></div><div class="metric"><span>Recovery B modeled improvement</span><strong>13 days</strong><em>72.2% of original delay</em></div><div class="metric"><span>Recovery B logic delta</span><strong>4 + / 3 −</strong><em>Added / removed links</em></div></div>
 <div class="layout">
 <div class="panel"><h2>Recovery A · duration compression</h2><div class="scroll"><table><thead><tr><th>Activity</th><th>Work package</th><th>Duration reduction</th></tr></thead><tbody>
+<tr><td>EXC-020</td><td>Excavation support and shoring (remaining duration only)</td><td>24 h (152 to 128 h)</td></tr>
 <tr><td>EXC-030</td><td>Basement 1 excavation</td><td>16 h</td></tr>
 <tr><td>EXC-040</td><td>Basement 2 excavation & dewatering</td><td>16 h</td></tr>
 <tr><td>TST-020</td><td>Integrated MEP functional testing</td><td>24 h</td></tr>
 <tr><td>TST-050</td><td>Snag closeout, manuals & training</td><td>24 h</td></tr>
-</tbody></table></div><p class="muted">80 hours is the sum of four individual reductions, not 80 hours of project finish improvement.</p></div>
+</tbody></table></div><p class="muted">The four target-duration edits total 80 working hours. The fifth edit removes 24 working hours from EXC-020 remaining duration. Validate the shoring quantities, crew and equipment capacity, productivity and inspection hold points before relying on the 15-day gain.</p></div>
 <div class="panel"><h2>Recovery B · logic optimization</h2><p>Three FS links are replaced with SS links and positive lags; an additional FS link preserves the inspection-to-handover gate.</p>
 <div class="scroll"><table><thead><tr><th>Interface</th><th>New relationship</th></tr></thead><tbody>
 <tr><td>TST-010 → TST-020</td><td>SS +80 h</td></tr><tr><td>TST-020 → TST-030</td><td>SS +112 h</td></tr><tr><td>TST-040 → TST-050</td><td>SS +80 h</td></tr><tr><td>TST-040 → M-HANDOVER</td><td>FS +0 h</td></tr>
