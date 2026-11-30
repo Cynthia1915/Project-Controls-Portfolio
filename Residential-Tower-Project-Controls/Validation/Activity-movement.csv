@@ -1,0 +1,796 @@
+comparison,activity,name,shift_calendar_days,float_hours
+BL01 to UPD01,M-START,Project Commencement,54.666666666666664,
+BL01 to UPD01,PRE-010,Construction drawings / design coordination,32.333333333333336,
+BL01 to UPD01,PRE-020,Permits and authority mobilization approvals,26.333333333333332,
+BL01 to UPD01,PRE-030,Site mobilization and temporary facilities,44.333333333333336,
+BL01 to UPD01,PRE-040,Survey control and site setting out,39.333333333333336,
+BL01 to UPD01,PRE-050,"HSE, QA/QC and method statement approvals",34.333333333333336,
+BL01 to UPD01,PRE-060,Long-lead equipment submittals and procurement,8.0,1528
+BL01 to UPD01,PRE-070,Facade system shop drawings and procurement,14.0,1648
+BL01 to UPD01,EXC-010,Site clearing and utility investigation,19.333333333333332,
+BL01 to UPD01,EXC-020,Excavation support / shoring installation,18.0,0
+BL01 to UPD01,EXC-030,Excavation to basement 1,18.0,0
+BL01 to UPD01,EXC-040,Excavation to basement 2 and dewatering,17.0,0
+BL01 to UPD01,EXC-050,Formation inspection and soil acceptance,18.0,0
+BL01 to UPD01,SUB-010,Blinding concrete and foundation layout,17.0,0
+BL01 to UPD01,SUB-020,"Raft reinforcement, embeds and formwork",17.0,0
+BL01 to UPD01,SUB-030,Raft pre-pour inspection,18.0,0
+BL01 to UPD01,SUB-040,Raft concrete pour and curing / strength release,17.0,0
+BL01 to UPD01,B2-010,Basement 2 columns and walls,18.0,0
+BL01 to UPD01,B2-020,Basement 2 slab formwork and reinforcement,18.0,0
+BL01 to UPD01,B2-030,Basement 2 MEP sleeves and pre-pour inspection,17.0,0
+BL01 to UPD01,B2-040,Basement 2 slab pour and strength release,17.0,0
+BL01 to UPD01,B1-010,Basement 1 columns and walls,18.0,0
+BL01 to UPD01,B1-020,Basement 1 slab formwork and reinforcement,17.0,0
+BL01 to UPD01,B1-030,Basement 1 MEP sleeves and pre-pour inspection,18.0,0
+BL01 to UPD01,B1-040,Basement 1 slab pour and strength release,17.0,0
+BL01 to UPD01,SUB-090,Basement external waterproofing and protection,17.0,1256
+BL01 to UPD01,SUB-100,Basement backfill and compaction,17.0,1256
+BL01 to UPD01,GF-010,Ground floor columns and core walls,17.0,0
+BL01 to UPD01,GF-020,Ground floor slab formwork and reinforcement,17.0,0
+BL01 to UPD01,GF-030,Ground floor embedded services / inspection,17.0,0
+BL01 to UPD01,GF-040,Ground floor concrete pour and release,17.0,0
+BL01 to UPD01,S01-010,L01 vertical elements / core,18.0,0
+BL01 to UPD01,S01-020,L01 slab formwork and reinforcement,18.0,0
+BL01 to UPD01,S01-030,L01 MEP embeds and pre-pour inspection,17.0,0
+BL01 to UPD01,S01-040,L01 slab concrete and workface release,17.0,0
+BL01 to UPD01,S02-010,L02 vertical elements / core,18.0,0
+BL01 to UPD01,S02-020,L02 slab formwork and reinforcement,17.0,0
+BL01 to UPD01,S02-030,L02 MEP embeds and pre-pour inspection,17.0,0
+BL01 to UPD01,S02-040,L02 slab concrete and workface release,18.0,0
+BL01 to UPD01,S03-010,L03 vertical elements / core,18.0,0
+BL01 to UPD01,S03-020,L03 slab formwork and reinforcement,17.0,0
+BL01 to UPD01,S03-030,L03 MEP embeds and pre-pour inspection,17.0,0
+BL01 to UPD01,S03-040,L03 slab concrete and workface release,18.0,0
+BL01 to UPD01,S04-010,L04 vertical elements / core,17.0,0
+BL01 to UPD01,S04-020,L04 slab formwork and reinforcement,17.0,0
+BL01 to UPD01,S04-030,L04 MEP embeds and pre-pour inspection,18.0,0
+BL01 to UPD01,S04-040,L04 slab concrete and workface release,18.0,0
+BL01 to UPD01,S05-010,L05 vertical elements / core,17.0,0
+BL01 to UPD01,S05-020,L05 slab formwork and reinforcement,18.0,0
+BL01 to UPD01,S05-030,L05 MEP embeds and pre-pour inspection,18.0,0
+BL01 to UPD01,S05-040,L05 slab concrete and workface release,17.0,0
+BL01 to UPD01,S06-010,L06 vertical elements / core,17.0,0
+BL01 to UPD01,S06-020,L06 slab formwork and reinforcement,18.0,0
+BL01 to UPD01,S06-030,L06 MEP embeds and pre-pour inspection,18.0,0
+BL01 to UPD01,S06-040,L06 slab concrete and workface release,17.0,0
+BL01 to UPD01,S07-010,L07 vertical elements / core,18.0,0
+BL01 to UPD01,S07-020,L07 slab formwork and reinforcement,18.0,0
+BL01 to UPD01,S07-030,L07 MEP embeds and pre-pour inspection,17.0,0
+BL01 to UPD01,S07-040,L07 slab concrete and workface release,17.0,0
+BL01 to UPD01,S08-010,L08 vertical elements / core,18.0,0
+BL01 to UPD01,S08-020,L08 slab formwork and reinforcement,17.0,0
+BL01 to UPD01,S08-030,L08 MEP embeds and pre-pour inspection,17.0,0
+BL01 to UPD01,S08-040,L08 slab concrete and workface release,18.0,0
+BL01 to UPD01,S09-010,L09 vertical elements / core,18.0,0
+BL01 to UPD01,S09-020,L09 slab formwork and reinforcement,17.0,0
+BL01 to UPD01,S09-030,L09 MEP embeds and pre-pour inspection,17.0,0
+BL01 to UPD01,S09-040,L09 slab concrete and workface release,18.0,0
+BL01 to UPD01,S10-010,L10 vertical elements / core,17.0,0
+BL01 to UPD01,S10-020,L10 slab formwork and reinforcement,17.0,0
+BL01 to UPD01,S10-030,L10 MEP embeds and pre-pour inspection,18.0,0
+BL01 to UPD01,S10-040,L10 slab concrete and workface release,18.0,0
+BL01 to UPD01,S11-010,L11 vertical elements / core,17.0,0
+BL01 to UPD01,S11-020,L11 slab formwork and reinforcement,18.0,0
+BL01 to UPD01,S11-030,L11 MEP embeds and pre-pour inspection,18.0,0
+BL01 to UPD01,S11-040,L11 slab concrete and workface release,17.0,0
+BL01 to UPD01,S12-010,L12 vertical elements / core,17.0,0
+BL01 to UPD01,S12-020,L12 slab formwork and reinforcement,18.0,0
+BL01 to UPD01,S12-030,L12 MEP embeds and pre-pour inspection,18.0,0
+BL01 to UPD01,S12-040,L12 slab concrete and workface release,17.0,0
+BL01 to UPD01,S13-010,L13 vertical elements / core,18.0,0
+BL01 to UPD01,S13-020,L13 slab formwork and reinforcement,18.0,0
+BL01 to UPD01,S13-030,L13 MEP embeds and pre-pour inspection,17.0,0
+BL01 to UPD01,S13-040,L13 slab concrete and workface release,17.0,0
+BL01 to UPD01,S14-010,L14 vertical elements / core,18.0,0
+BL01 to UPD01,S14-020,L14 slab formwork and reinforcement,17.0,0
+BL01 to UPD01,S14-030,L14 MEP embeds and pre-pour inspection,17.0,0
+BL01 to UPD01,S14-040,L14 slab concrete and workface release,18.0,0
+BL01 to UPD01,S15-010,L15 vertical elements / core,18.0,0
+BL01 to UPD01,S15-020,L15 slab formwork and reinforcement,17.0,0
+BL01 to UPD01,S15-030,L15 MEP embeds and pre-pour inspection,17.0,0
+BL01 to UPD01,S15-040,L15 slab concrete and workface release,18.0,0
+BL01 to UPD01,RF-010,"Roof slab formwork, reinforcement and embeds",18.0,176
+BL01 to UPD01,RF-020,Roof slab pour and structural release,18.0,176
+BL01 to UPD01,M-STRUCT,Structure Complete,18.0,216
+BL01 to UPD01,RF-030,"Roof falls, waterproofing and insulation",18.0,176
+BL01 to UPD01,RF-040,Roof waterproofing flood test and protection,18.0,176
+BL01 to UPD01,ENV-01-010,Facade brackets and substrate L01-L03,17.0,672
+BL01 to UPD01,ENV-01-020,Facade glazing / cladding L01-L03,18.0,672
+BL01 to UPD01,ENV-01-030,Facade sealants and water testing L01-L03,18.0,672
+BL01 to UPD01,ENV-02-010,Facade brackets and substrate L04-L06,18.0,504
+BL01 to UPD01,ENV-02-020,Facade glazing / cladding L04-L06,17.0,504
+BL01 to UPD01,ENV-02-030,Facade sealants and water testing L04-L06,17.0,504
+BL01 to UPD01,ENV-03-010,Facade brackets and substrate L07-L09,17.0,336
+BL01 to UPD01,ENV-03-020,Facade glazing / cladding L07-L09,18.0,336
+BL01 to UPD01,ENV-03-030,Facade sealants and water testing L07-L09,18.0,336
+BL01 to UPD01,ENV-04-010,Facade brackets and substrate L10-L12,18.0,168
+BL01 to UPD01,ENV-04-020,Facade glazing / cladding L10-L12,17.0,168
+BL01 to UPD01,ENV-04-030,Facade sealants and water testing L10-L12,17.0,168
+BL01 to UPD01,ENV-05-010,Facade brackets and substrate L13-L15,17.0,0
+BL01 to UPD01,ENV-05-020,Facade glazing / cladding L13-L15,18.0,0
+BL01 to UPD01,ENV-05-030,Facade sealants and water testing L13-L15,18.0,0
+BL01 to UPD01,M-ENVELOPE,Building Envelope Complete,18.0,168
+BL01 to UPD01,MEP-010,MEP coordinated shop drawings / builders work,32.0,1936
+BL01 to UPD01,MEP-020,Main electrical and plumbing risers,17.0,1008
+BL01 to UPD01,MEP-030,MEP equipment delivery and plant room readiness,17.0,952
+BL01 to UPD01,MEP-040,Install main plant and electrical switchgear,17.0,952
+BL01 to UPD01,MEP-050,Main distribution pipework and cable containment,18.0,952
+BL01 to UPD01,L01-M10,L01 MEP first fix / rough-in,18.0,792
+BL01 to UPD01,L01-M20,L01 MEP rough-in pressure / continuity tests,17.0,792
+BL01 to UPD01,L01-A10,L01 partitions and wall framing,17.0,808
+BL01 to UPD01,L01-A20,L01 plaster / board closing,17.0,792
+BL01 to UPD01,L01-A30,L01 screeds and wet area waterproofing,17.0,792
+BL01 to UPD01,L01-A40,L01 tiling and flooring,18.0,672
+BL01 to UPD01,L01-A50,"L01 ceilings, paint and joinery",18.0,672
+BL01 to UPD01,L01-M30,L01 MEP second fix and fixtures,17.0,672
+BL01 to UPD01,L01-A60,L01 final finishes / snagging,18.0,672
+BL01 to UPD01,L02-M10,L02 MEP first fix / rough-in,17.0,736
+BL01 to UPD01,L02-M20,L02 MEP rough-in pressure / continuity tests,18.0,736
+BL01 to UPD01,L02-A10,L02 partitions and wall framing,17.0,752
+BL01 to UPD01,L02-A20,L02 plaster / board closing,17.0,736
+BL01 to UPD01,L02-A30,L02 screeds and wet area waterproofing,18.0,736
+BL01 to UPD01,L02-A40,L02 tiling and flooring,18.0,672
+BL01 to UPD01,L02-A50,"L02 ceilings, paint and joinery",18.0,672
+BL01 to UPD01,L02-M30,L02 MEP second fix and fixtures,17.0,672
+BL01 to UPD01,L02-A60,L02 final finishes / snagging,18.0,672
+BL01 to UPD01,L03-M10,L03 MEP first fix / rough-in,17.0,680
+BL01 to UPD01,L03-M20,L03 MEP rough-in pressure / continuity tests,18.0,680
+BL01 to UPD01,L03-A10,L03 partitions and wall framing,17.0,696
+BL01 to UPD01,L03-A20,L03 plaster / board closing,17.0,680
+BL01 to UPD01,L03-A30,L03 screeds and wet area waterproofing,18.0,680
+BL01 to UPD01,L03-A40,L03 tiling and flooring,18.0,672
+BL01 to UPD01,L03-A50,"L03 ceilings, paint and joinery",18.0,672
+BL01 to UPD01,L03-M30,L03 MEP second fix and fixtures,17.0,672
+BL01 to UPD01,L03-A60,L03 final finishes / snagging,18.0,672
+BL01 to UPD01,L04-M10,L04 MEP first fix / rough-in,17.0,624
+BL01 to UPD01,L04-M20,L04 MEP rough-in pressure / continuity tests,18.0,624
+BL01 to UPD01,L04-A10,L04 partitions and wall framing,18.0,640
+BL01 to UPD01,L04-A20,L04 plaster / board closing,18.0,624
+BL01 to UPD01,L04-A30,L04 screeds and wet area waterproofing,18.0,624
+BL01 to UPD01,L04-A40,L04 tiling and flooring,17.0,504
+BL01 to UPD01,L04-A50,"L04 ceilings, paint and joinery",17.0,504
+BL01 to UPD01,L04-M30,L04 MEP second fix and fixtures,18.0,504
+BL01 to UPD01,L04-A60,L04 final finishes / snagging,17.0,504
+BL01 to UPD01,L05-M10,L05 MEP first fix / rough-in,18.0,568
+BL01 to UPD01,L05-M20,L05 MEP rough-in pressure / continuity tests,17.0,568
+BL01 to UPD01,L05-A10,L05 partitions and wall framing,18.0,584
+BL01 to UPD01,L05-A20,L05 plaster / board closing,18.0,568
+BL01 to UPD01,L05-A30,L05 screeds and wet area waterproofing,17.0,568
+BL01 to UPD01,L05-A40,L05 tiling and flooring,17.0,504
+BL01 to UPD01,L05-A50,"L05 ceilings, paint and joinery",17.0,504
+BL01 to UPD01,L05-M30,L05 MEP second fix and fixtures,18.0,504
+BL01 to UPD01,L05-A60,L05 final finishes / snagging,17.0,504
+BL01 to UPD01,L06-M10,L06 MEP first fix / rough-in,18.0,512
+BL01 to UPD01,L06-M20,L06 MEP rough-in pressure / continuity tests,17.0,512
+BL01 to UPD01,L06-A10,L06 partitions and wall framing,18.0,528
+BL01 to UPD01,L06-A20,L06 plaster / board closing,18.0,512
+BL01 to UPD01,L06-A30,L06 screeds and wet area waterproofing,17.0,512
+BL01 to UPD01,L06-A40,L06 tiling and flooring,17.0,504
+BL01 to UPD01,L06-A50,"L06 ceilings, paint and joinery",17.0,504
+BL01 to UPD01,L06-M30,L06 MEP second fix and fixtures,18.0,504
+BL01 to UPD01,L06-A60,L06 final finishes / snagging,17.0,504
+BL01 to UPD01,L07-M10,L07 MEP first fix / rough-in,18.0,456
+BL01 to UPD01,L07-M20,L07 MEP rough-in pressure / continuity tests,17.0,456
+BL01 to UPD01,L07-A10,L07 partitions and wall framing,17.0,472
+BL01 to UPD01,L07-A20,L07 plaster / board closing,17.0,456
+BL01 to UPD01,L07-A30,L07 screeds and wet area waterproofing,17.0,456
+BL01 to UPD01,L07-A40,L07 tiling and flooring,18.0,336
+BL01 to UPD01,L07-A50,"L07 ceilings, paint and joinery",18.0,336
+BL01 to UPD01,L07-M30,L07 MEP second fix and fixtures,17.0,336
+BL01 to UPD01,L07-A60,L07 final finishes / snagging,18.0,336
+BL01 to UPD01,L08-M10,L08 MEP first fix / rough-in,17.0,400
+BL01 to UPD01,L08-M20,L08 MEP rough-in pressure / continuity tests,18.0,400
+BL01 to UPD01,L08-A10,L08 partitions and wall framing,17.0,416
+BL01 to UPD01,L08-A20,L08 plaster / board closing,17.0,400
+BL01 to UPD01,L08-A30,L08 screeds and wet area waterproofing,18.0,400
+BL01 to UPD01,L08-A40,L08 tiling and flooring,18.0,336
+BL01 to UPD01,L08-A50,"L08 ceilings, paint and joinery",18.0,336
+BL01 to UPD01,L08-M30,L08 MEP second fix and fixtures,17.0,336
+BL01 to UPD01,L08-A60,L08 final finishes / snagging,18.0,336
+BL01 to UPD01,L09-M10,L09 MEP first fix / rough-in,17.0,344
+BL01 to UPD01,L09-M20,L09 MEP rough-in pressure / continuity tests,18.0,344
+BL01 to UPD01,L09-A10,L09 partitions and wall framing,17.0,360
+BL01 to UPD01,L09-A20,L09 plaster / board closing,17.0,344
+BL01 to UPD01,L09-A30,L09 screeds and wet area waterproofing,18.0,344
+BL01 to UPD01,L09-A40,L09 tiling and flooring,18.0,336
+BL01 to UPD01,L09-A50,"L09 ceilings, paint and joinery",18.0,336
+BL01 to UPD01,L09-M30,L09 MEP second fix and fixtures,17.0,336
+BL01 to UPD01,L09-A60,L09 final finishes / snagging,18.0,336
+BL01 to UPD01,L10-M10,L10 MEP first fix / rough-in,17.0,288
+BL01 to UPD01,L10-M20,L10 MEP rough-in pressure / continuity tests,18.0,288
+BL01 to UPD01,L10-A10,L10 partitions and wall framing,18.0,304
+BL01 to UPD01,L10-A20,L10 plaster / board closing,18.0,288
+BL01 to UPD01,L10-A30,L10 screeds and wet area waterproofing,18.0,288
+BL01 to UPD01,L10-A40,L10 tiling and flooring,17.0,168
+BL01 to UPD01,L10-A50,"L10 ceilings, paint and joinery",17.0,168
+BL01 to UPD01,L10-M30,L10 MEP second fix and fixtures,18.0,168
+BL01 to UPD01,L10-A60,L10 final finishes / snagging,17.0,168
+BL01 to UPD01,L11-M10,L11 MEP first fix / rough-in,18.0,232
+BL01 to UPD01,L11-M20,L11 MEP rough-in pressure / continuity tests,17.0,232
+BL01 to UPD01,L11-A10,L11 partitions and wall framing,18.0,248
+BL01 to UPD01,L11-A20,L11 plaster / board closing,18.0,232
+BL01 to UPD01,L11-A30,L11 screeds and wet area waterproofing,17.0,232
+BL01 to UPD01,L11-A40,L11 tiling and flooring,17.0,168
+BL01 to UPD01,L11-A50,"L11 ceilings, paint and joinery",17.0,168
+BL01 to UPD01,L11-M30,L11 MEP second fix and fixtures,18.0,168
+BL01 to UPD01,L11-A60,L11 final finishes / snagging,17.0,168
+BL01 to UPD01,L12-M10,L12 MEP first fix / rough-in,18.0,176
+BL01 to UPD01,L12-M20,L12 MEP rough-in pressure / continuity tests,17.0,176
+BL01 to UPD01,L12-A10,L12 partitions and wall framing,18.0,192
+BL01 to UPD01,L12-A20,L12 plaster / board closing,18.0,176
+BL01 to UPD01,L12-A30,L12 screeds and wet area waterproofing,17.0,176
+BL01 to UPD01,L12-A40,L12 tiling and flooring,17.0,168
+BL01 to UPD01,L12-A50,"L12 ceilings, paint and joinery",17.0,168
+BL01 to UPD01,L12-M30,L12 MEP second fix and fixtures,18.0,168
+BL01 to UPD01,L12-A60,L12 final finishes / snagging,17.0,168
+BL01 to UPD01,L13-M10,L13 MEP first fix / rough-in,18.0,120
+BL01 to UPD01,L13-M20,L13 MEP rough-in pressure / continuity tests,17.0,120
+BL01 to UPD01,L13-A10,L13 partitions and wall framing,17.0,136
+BL01 to UPD01,L13-A20,L13 plaster / board closing,17.0,120
+BL01 to UPD01,L13-A30,L13 screeds and wet area waterproofing,17.0,120
+BL01 to UPD01,L13-A40,L13 tiling and flooring,18.0,0
+BL01 to UPD01,L13-A50,"L13 ceilings, paint and joinery",18.0,0
+BL01 to UPD01,L13-M30,L13 MEP second fix and fixtures,17.0,0
+BL01 to UPD01,L13-A60,L13 final finishes / snagging,18.0,0
+BL01 to UPD01,L14-M10,L14 MEP first fix / rough-in,17.0,64
+BL01 to UPD01,L14-M20,L14 MEP rough-in pressure / continuity tests,18.0,64
+BL01 to UPD01,L14-A10,L14 partitions and wall framing,17.0,80
+BL01 to UPD01,L14-A20,L14 plaster / board closing,17.0,64
+BL01 to UPD01,L14-A30,L14 screeds and wet area waterproofing,18.0,64
+BL01 to UPD01,L14-A40,L14 tiling and flooring,18.0,0
+BL01 to UPD01,L14-A50,"L14 ceilings, paint and joinery",18.0,0
+BL01 to UPD01,L14-M30,L14 MEP second fix and fixtures,17.0,0
+BL01 to UPD01,L14-A60,L14 final finishes / snagging,18.0,0
+BL01 to UPD01,L15-M10,L15 MEP first fix / rough-in,17.0,8
+BL01 to UPD01,L15-M20,L15 MEP rough-in pressure / continuity tests,18.0,8
+BL01 to UPD01,L15-A10,L15 partitions and wall framing,17.0,24
+BL01 to UPD01,L15-A20,L15 plaster / board closing,17.0,8
+BL01 to UPD01,L15-A30,L15 screeds and wet area waterproofing,18.0,8
+BL01 to UPD01,L15-A40,L15 tiling and flooring,18.0,0
+BL01 to UPD01,L15-A50,"L15 ceilings, paint and joinery",18.0,0
+BL01 to UPD01,L15-M30,L15 MEP second fix and fixtures,17.0,0
+BL01 to UPD01,L15-A60,L15 final finishes / snagging,18.0,0
+BL01 to UPD01,COM-010,Lobby and common corridor finishes,17.0,1448
+BL01 to UPD01,COM-020,Staircase finishes and handrails,18.0,552
+BL01 to UPD01,LFT-010,Lift shaft survey and guide rail installation,17.0,216
+BL01 to UPD01,LFT-020,Lift equipment installation,17.0,216
+BL01 to UPD01,LFT-030,Lift testing and authority inspection,17.0,216
+BL01 to UPD01,EXT-010,External drainage and utility tie-ins,17.0,1256
+BL01 to UPD01,EXT-020,"External paving, access and landscaping",17.0,368
+BL01 to UPD01,TST-010,MEP precommissioning and flushing,17.0,168
+BL01 to UPD01,TST-020,Integrated MEP functional testing,17.0,0
+BL01 to UPD01,TST-030,Fire / life safety integrated test and inspection,18.0,0
+BL01 to UPD01,TST-040,Authority inspections and occupancy approvals,17.0,0
+BL01 to UPD01,TST-050,"Final snag closeout, O&M manuals and training",18.0,0
+BL01 to UPD01,M-HANDOVER,Practical Completion / Handover,18.0,0
+UPD01 to REC-A,M-START,Project Commencement,0.0,
+UPD01 to REC-A,PRE-010,Construction drawings / design coordination,0.0,
+UPD01 to REC-A,PRE-020,Permits and authority mobilization approvals,0.0,
+UPD01 to REC-A,PRE-030,Site mobilization and temporary facilities,0.0,
+UPD01 to REC-A,PRE-040,Survey control and site setting out,0.0,
+UPD01 to REC-A,PRE-050,"HSE, QA/QC and method statement approvals",0.0,
+UPD01 to REC-A,PRE-060,Long-lead equipment submittals and procurement,0.0,1472
+UPD01 to REC-A,PRE-070,Facade system shop drawings and procurement,0.0,1592
+UPD01 to REC-A,EXC-010,Site clearing and utility investigation,0.0,
+UPD01 to REC-A,EXC-020,Excavation support / shoring installation,-4.0,0
+UPD01 to REC-A,EXC-030,Excavation to basement 1,-6.0,0
+UPD01 to REC-A,EXC-040,Excavation to basement 2 and dewatering,-8.0,0
+UPD01 to REC-A,EXC-050,Formation inspection and soil acceptance,-9.0,0
+UPD01 to REC-A,SUB-010,Blinding concrete and foundation layout,-8.0,0
+UPD01 to REC-A,SUB-020,"Raft reinforcement, embeds and formwork",-8.0,0
+UPD01 to REC-A,SUB-030,Raft pre-pour inspection,-8.0,0
+UPD01 to REC-A,SUB-040,Raft concrete pour and curing / strength release,-8.0,0
+UPD01 to REC-A,B2-010,Basement 2 columns and walls,-8.0,0
+UPD01 to REC-A,B2-020,Basement 2 slab formwork and reinforcement,-9.0,0
+UPD01 to REC-A,B2-030,Basement 2 MEP sleeves and pre-pour inspection,-8.0,0
+UPD01 to REC-A,B2-040,Basement 2 slab pour and strength release,-8.0,0
+UPD01 to REC-A,B1-010,Basement 1 columns and walls,-8.0,0
+UPD01 to REC-A,B1-020,Basement 1 slab formwork and reinforcement,-8.0,0
+UPD01 to REC-A,B1-030,Basement 1 MEP sleeves and pre-pour inspection,-8.0,0
+UPD01 to REC-A,B1-040,Basement 1 slab pour and strength release,-8.0,0
+UPD01 to REC-A,SUB-090,Basement external waterproofing and protection,-8.0,1232
+UPD01 to REC-A,SUB-100,Basement backfill and compaction,-8.0,1232
+UPD01 to REC-A,GF-010,Ground floor columns and core walls,-8.0,0
+UPD01 to REC-A,GF-020,Ground floor slab formwork and reinforcement,-8.0,0
+UPD01 to REC-A,GF-030,Ground floor embedded services / inspection,-8.0,0
+UPD01 to REC-A,GF-040,Ground floor concrete pour and release,-8.0,0
+UPD01 to REC-A,S01-010,L01 vertical elements / core,-9.0,0
+UPD01 to REC-A,S01-020,L01 slab formwork and reinforcement,-8.0,0
+UPD01 to REC-A,S01-030,L01 MEP embeds and pre-pour inspection,-8.0,0
+UPD01 to REC-A,S01-040,L01 slab concrete and workface release,-8.0,0
+UPD01 to REC-A,S02-010,L02 vertical elements / core,-8.0,0
+UPD01 to REC-A,S02-020,L02 slab formwork and reinforcement,-8.0,0
+UPD01 to REC-A,S02-030,L02 MEP embeds and pre-pour inspection,-8.0,0
+UPD01 to REC-A,S02-040,L02 slab concrete and workface release,-9.0,0
+UPD01 to REC-A,S03-010,L03 vertical elements / core,-8.0,0
+UPD01 to REC-A,S03-020,L03 slab formwork and reinforcement,-8.0,0
+UPD01 to REC-A,S03-030,L03 MEP embeds and pre-pour inspection,-8.0,0
+UPD01 to REC-A,S03-040,L03 slab concrete and workface release,-8.0,0
+UPD01 to REC-A,S04-010,L04 vertical elements / core,-8.0,0
+UPD01 to REC-A,S04-020,L04 slab formwork and reinforcement,-8.0,0
+UPD01 to REC-A,S04-030,L04 MEP embeds and pre-pour inspection,-9.0,0
+UPD01 to REC-A,S04-040,L04 slab concrete and workface release,-8.0,0
+UPD01 to REC-A,S05-010,L05 vertical elements / core,-8.0,0
+UPD01 to REC-A,S05-020,L05 slab formwork and reinforcement,-9.0,0
+UPD01 to REC-A,S05-030,L05 MEP embeds and pre-pour inspection,-8.0,0
+UPD01 to REC-A,S05-040,L05 slab concrete and workface release,-8.0,0
+UPD01 to REC-A,S06-010,L06 vertical elements / core,-8.0,0
+UPD01 to REC-A,S06-020,L06 slab formwork and reinforcement,-8.0,0
+UPD01 to REC-A,S06-030,L06 MEP embeds and pre-pour inspection,-8.0,0
+UPD01 to REC-A,S06-040,L06 slab concrete and workface release,-8.0,0
+UPD01 to REC-A,S07-010,L07 vertical elements / core,-9.0,0
+UPD01 to REC-A,S07-020,L07 slab formwork and reinforcement,-8.0,0
+UPD01 to REC-A,S07-030,L07 MEP embeds and pre-pour inspection,-8.0,0
+UPD01 to REC-A,S07-040,L07 slab concrete and workface release,-8.0,0
+UPD01 to REC-A,S08-010,L08 vertical elements / core,-8.0,0
+UPD01 to REC-A,S08-020,L08 slab formwork and reinforcement,-8.0,0
+UPD01 to REC-A,S08-030,L08 MEP embeds and pre-pour inspection,-8.0,0
+UPD01 to REC-A,S08-040,L08 slab concrete and workface release,-9.0,0
+UPD01 to REC-A,S09-010,L09 vertical elements / core,-8.0,0
+UPD01 to REC-A,S09-020,L09 slab formwork and reinforcement,-8.0,0
+UPD01 to REC-A,S09-030,L09 MEP embeds and pre-pour inspection,-8.0,0
+UPD01 to REC-A,S09-040,L09 slab concrete and workface release,-8.0,0
+UPD01 to REC-A,S10-010,L10 vertical elements / core,-8.0,0
+UPD01 to REC-A,S10-020,L10 slab formwork and reinforcement,-8.0,0
+UPD01 to REC-A,S10-030,L10 MEP embeds and pre-pour inspection,-9.0,0
+UPD01 to REC-A,S10-040,L10 slab concrete and workface release,-8.0,0
+UPD01 to REC-A,S11-010,L11 vertical elements / core,-8.0,0
+UPD01 to REC-A,S11-020,L11 slab formwork and reinforcement,-9.0,0
+UPD01 to REC-A,S11-030,L11 MEP embeds and pre-pour inspection,-8.0,0
+UPD01 to REC-A,S11-040,L11 slab concrete and workface release,-8.0,0
+UPD01 to REC-A,S12-010,L12 vertical elements / core,-8.0,0
+UPD01 to REC-A,S12-020,L12 slab formwork and reinforcement,-8.0,0
+UPD01 to REC-A,S12-030,L12 MEP embeds and pre-pour inspection,-8.0,0
+UPD01 to REC-A,S12-040,L12 slab concrete and workface release,-8.0,0
+UPD01 to REC-A,S13-010,L13 vertical elements / core,-9.0,0
+UPD01 to REC-A,S13-020,L13 slab formwork and reinforcement,-8.0,0
+UPD01 to REC-A,S13-030,L13 MEP embeds and pre-pour inspection,-8.0,0
+UPD01 to REC-A,S13-040,L13 slab concrete and workface release,-8.0,0
+UPD01 to REC-A,S14-010,L14 vertical elements / core,-8.0,0
+UPD01 to REC-A,S14-020,L14 slab formwork and reinforcement,-8.0,0
+UPD01 to REC-A,S14-030,L14 MEP embeds and pre-pour inspection,-8.0,0
+UPD01 to REC-A,S14-040,L14 slab concrete and workface release,-9.0,0
+UPD01 to REC-A,S15-010,L15 vertical elements / core,-8.0,0
+UPD01 to REC-A,S15-020,L15 slab formwork and reinforcement,-8.0,0
+UPD01 to REC-A,S15-030,L15 MEP embeds and pre-pour inspection,-8.0,0
+UPD01 to REC-A,S15-040,L15 slab concrete and workface release,-8.0,0
+UPD01 to REC-A,RF-010,"Roof slab formwork, reinforcement and embeds",-8.0,176
+UPD01 to REC-A,RF-020,Roof slab pour and structural release,-8.0,176
+UPD01 to REC-A,M-STRUCT,Structure Complete,-8.0,192
+UPD01 to REC-A,RF-030,"Roof falls, waterproofing and insulation",-8.0,176
+UPD01 to REC-A,RF-040,Roof waterproofing flood test and protection,-8.0,176
+UPD01 to REC-A,ENV-01-010,Facade brackets and substrate L01-L03,-8.0,672
+UPD01 to REC-A,ENV-01-020,Facade glazing / cladding L01-L03,-8.0,672
+UPD01 to REC-A,ENV-01-030,Facade sealants and water testing L01-L03,-8.0,672
+UPD01 to REC-A,ENV-02-010,Facade brackets and substrate L04-L06,-8.0,504
+UPD01 to REC-A,ENV-02-020,Facade glazing / cladding L04-L06,-8.0,504
+UPD01 to REC-A,ENV-02-030,Facade sealants and water testing L04-L06,-8.0,504
+UPD01 to REC-A,ENV-03-010,Facade brackets and substrate L07-L09,-8.0,336
+UPD01 to REC-A,ENV-03-020,Facade glazing / cladding L07-L09,-8.0,336
+UPD01 to REC-A,ENV-03-030,Facade sealants and water testing L07-L09,-8.0,336
+UPD01 to REC-A,ENV-04-010,Facade brackets and substrate L10-L12,-8.0,168
+UPD01 to REC-A,ENV-04-020,Facade glazing / cladding L10-L12,-8.0,168
+UPD01 to REC-A,ENV-04-030,Facade sealants and water testing L10-L12,-8.0,168
+UPD01 to REC-A,ENV-05-010,Facade brackets and substrate L13-L15,-8.0,0
+UPD01 to REC-A,ENV-05-020,Facade glazing / cladding L13-L15,-8.0,0
+UPD01 to REC-A,ENV-05-030,Facade sealants and water testing L13-L15,-8.0,0
+UPD01 to REC-A,M-ENVELOPE,Building Envelope Complete,-8.0,168
+UPD01 to REC-A,MEP-010,MEP coordinated shop drawings / builders work,0.0,1880
+UPD01 to REC-A,MEP-020,Main electrical and plumbing risers,-8.0,1008
+UPD01 to REC-A,MEP-030,MEP equipment delivery and plant room readiness,-8.0,952
+UPD01 to REC-A,MEP-040,Install main plant and electrical switchgear,-8.0,952
+UPD01 to REC-A,MEP-050,Main distribution pipework and cable containment,-9.0,952
+UPD01 to REC-A,L01-M10,L01 MEP first fix / rough-in,-8.0,792
+UPD01 to REC-A,L01-M20,L01 MEP rough-in pressure / continuity tests,-8.0,792
+UPD01 to REC-A,L01-A10,L01 partitions and wall framing,-8.0,808
+UPD01 to REC-A,L01-A20,L01 plaster / board closing,-8.0,792
+UPD01 to REC-A,L01-A30,L01 screeds and wet area waterproofing,-8.0,792
+UPD01 to REC-A,L01-A40,L01 tiling and flooring,-8.0,672
+UPD01 to REC-A,L01-A50,"L01 ceilings, paint and joinery",-8.0,672
+UPD01 to REC-A,L01-M30,L01 MEP second fix and fixtures,-8.0,672
+UPD01 to REC-A,L01-A60,L01 final finishes / snagging,-8.0,672
+UPD01 to REC-A,L02-M10,L02 MEP first fix / rough-in,-8.0,736
+UPD01 to REC-A,L02-M20,L02 MEP rough-in pressure / continuity tests,-9.0,736
+UPD01 to REC-A,L02-A10,L02 partitions and wall framing,-8.0,752
+UPD01 to REC-A,L02-A20,L02 plaster / board closing,-8.0,736
+UPD01 to REC-A,L02-A30,L02 screeds and wet area waterproofing,-9.0,736
+UPD01 to REC-A,L02-A40,L02 tiling and flooring,-8.0,672
+UPD01 to REC-A,L02-A50,"L02 ceilings, paint and joinery",-8.0,672
+UPD01 to REC-A,L02-M30,L02 MEP second fix and fixtures,-8.0,672
+UPD01 to REC-A,L02-A60,L02 final finishes / snagging,-8.0,672
+UPD01 to REC-A,L03-M10,L03 MEP first fix / rough-in,-8.0,680
+UPD01 to REC-A,L03-M20,L03 MEP rough-in pressure / continuity tests,-8.0,680
+UPD01 to REC-A,L03-A10,L03 partitions and wall framing,-8.0,696
+UPD01 to REC-A,L03-A20,L03 plaster / board closing,-8.0,680
+UPD01 to REC-A,L03-A30,L03 screeds and wet area waterproofing,-8.0,680
+UPD01 to REC-A,L03-A40,L03 tiling and flooring,-8.0,672
+UPD01 to REC-A,L03-A50,"L03 ceilings, paint and joinery",-8.0,672
+UPD01 to REC-A,L03-M30,L03 MEP second fix and fixtures,-8.0,672
+UPD01 to REC-A,L03-A60,L03 final finishes / snagging,-8.0,672
+UPD01 to REC-A,L04-M10,L04 MEP first fix / rough-in,-8.0,624
+UPD01 to REC-A,L04-M20,L04 MEP rough-in pressure / continuity tests,-8.0,624
+UPD01 to REC-A,L04-A10,L04 partitions and wall framing,-9.0,640
+UPD01 to REC-A,L04-A20,L04 plaster / board closing,-9.0,624
+UPD01 to REC-A,L04-A30,L04 screeds and wet area waterproofing,-8.0,624
+UPD01 to REC-A,L04-A40,L04 tiling and flooring,-8.0,504
+UPD01 to REC-A,L04-A50,"L04 ceilings, paint and joinery",-8.0,504
+UPD01 to REC-A,L04-M30,L04 MEP second fix and fixtures,-9.0,504
+UPD01 to REC-A,L04-A60,L04 final finishes / snagging,-8.0,504
+UPD01 to REC-A,L05-M10,L05 MEP first fix / rough-in,-9.0,568
+UPD01 to REC-A,L05-M20,L05 MEP rough-in pressure / continuity tests,-8.0,568
+UPD01 to REC-A,L05-A10,L05 partitions and wall framing,-8.0,584
+UPD01 to REC-A,L05-A20,L05 plaster / board closing,-8.0,568
+UPD01 to REC-A,L05-A30,L05 screeds and wet area waterproofing,-8.0,568
+UPD01 to REC-A,L05-A40,L05 tiling and flooring,-8.0,504
+UPD01 to REC-A,L05-A50,"L05 ceilings, paint and joinery",-8.0,504
+UPD01 to REC-A,L05-M30,L05 MEP second fix and fixtures,-9.0,504
+UPD01 to REC-A,L05-A60,L05 final finishes / snagging,-8.0,504
+UPD01 to REC-A,L06-M10,L06 MEP first fix / rough-in,-8.0,512
+UPD01 to REC-A,L06-M20,L06 MEP rough-in pressure / continuity tests,-8.0,512
+UPD01 to REC-A,L06-A10,L06 partitions and wall framing,-8.0,528
+UPD01 to REC-A,L06-A20,L06 plaster / board closing,-8.0,512
+UPD01 to REC-A,L06-A30,L06 screeds and wet area waterproofing,-8.0,512
+UPD01 to REC-A,L06-A40,L06 tiling and flooring,-8.0,504
+UPD01 to REC-A,L06-A50,"L06 ceilings, paint and joinery",-8.0,504
+UPD01 to REC-A,L06-M30,L06 MEP second fix and fixtures,-9.0,504
+UPD01 to REC-A,L06-A60,L06 final finishes / snagging,-8.0,504
+UPD01 to REC-A,L07-M10,L07 MEP first fix / rough-in,-8.0,456
+UPD01 to REC-A,L07-M20,L07 MEP rough-in pressure / continuity tests,-8.0,456
+UPD01 to REC-A,L07-A10,L07 partitions and wall framing,-8.0,472
+UPD01 to REC-A,L07-A20,L07 plaster / board closing,-8.0,456
+UPD01 to REC-A,L07-A30,L07 screeds and wet area waterproofing,-8.0,456
+UPD01 to REC-A,L07-A40,L07 tiling and flooring,-8.0,336
+UPD01 to REC-A,L07-A50,"L07 ceilings, paint and joinery",-8.0,336
+UPD01 to REC-A,L07-M30,L07 MEP second fix and fixtures,-8.0,336
+UPD01 to REC-A,L07-A60,L07 final finishes / snagging,-8.0,336
+UPD01 to REC-A,L08-M10,L08 MEP first fix / rough-in,-8.0,400
+UPD01 to REC-A,L08-M20,L08 MEP rough-in pressure / continuity tests,-9.0,400
+UPD01 to REC-A,L08-A10,L08 partitions and wall framing,-8.0,416
+UPD01 to REC-A,L08-A20,L08 plaster / board closing,-8.0,400
+UPD01 to REC-A,L08-A30,L08 screeds and wet area waterproofing,-9.0,400
+UPD01 to REC-A,L08-A40,L08 tiling and flooring,-8.0,336
+UPD01 to REC-A,L08-A50,"L08 ceilings, paint and joinery",-8.0,336
+UPD01 to REC-A,L08-M30,L08 MEP second fix and fixtures,-8.0,336
+UPD01 to REC-A,L08-A60,L08 final finishes / snagging,-8.0,336
+UPD01 to REC-A,L09-M10,L09 MEP first fix / rough-in,-8.0,344
+UPD01 to REC-A,L09-M20,L09 MEP rough-in pressure / continuity tests,-8.0,344
+UPD01 to REC-A,L09-A10,L09 partitions and wall framing,-8.0,360
+UPD01 to REC-A,L09-A20,L09 plaster / board closing,-8.0,344
+UPD01 to REC-A,L09-A30,L09 screeds and wet area waterproofing,-8.0,344
+UPD01 to REC-A,L09-A40,L09 tiling and flooring,-8.0,336
+UPD01 to REC-A,L09-A50,"L09 ceilings, paint and joinery",-8.0,336
+UPD01 to REC-A,L09-M30,L09 MEP second fix and fixtures,-8.0,336
+UPD01 to REC-A,L09-A60,L09 final finishes / snagging,-8.0,336
+UPD01 to REC-A,L10-M10,L10 MEP first fix / rough-in,-8.0,288
+UPD01 to REC-A,L10-M20,L10 MEP rough-in pressure / continuity tests,-8.0,288
+UPD01 to REC-A,L10-A10,L10 partitions and wall framing,-9.0,304
+UPD01 to REC-A,L10-A20,L10 plaster / board closing,-9.0,288
+UPD01 to REC-A,L10-A30,L10 screeds and wet area waterproofing,-8.0,288
+UPD01 to REC-A,L10-A40,L10 tiling and flooring,-8.0,168
+UPD01 to REC-A,L10-A50,"L10 ceilings, paint and joinery",-8.0,168
+UPD01 to REC-A,L10-M30,L10 MEP second fix and fixtures,-9.0,168
+UPD01 to REC-A,L10-A60,L10 final finishes / snagging,-8.0,168
+UPD01 to REC-A,L11-M10,L11 MEP first fix / rough-in,-9.0,232
+UPD01 to REC-A,L11-M20,L11 MEP rough-in pressure / continuity tests,-8.0,232
+UPD01 to REC-A,L11-A10,L11 partitions and wall framing,-8.0,248
+UPD01 to REC-A,L11-A20,L11 plaster / board closing,-8.0,232
+UPD01 to REC-A,L11-A30,L11 screeds and wet area waterproofing,-8.0,232
+UPD01 to REC-A,L11-A40,L11 tiling and flooring,-8.0,168
+UPD01 to REC-A,L11-A50,"L11 ceilings, paint and joinery",-8.0,168
+UPD01 to REC-A,L11-M30,L11 MEP second fix and fixtures,-9.0,168
+UPD01 to REC-A,L11-A60,L11 final finishes / snagging,-8.0,168
+UPD01 to REC-A,L12-M10,L12 MEP first fix / rough-in,-8.0,176
+UPD01 to REC-A,L12-M20,L12 MEP rough-in pressure / continuity tests,-8.0,176
+UPD01 to REC-A,L12-A10,L12 partitions and wall framing,-8.0,192
+UPD01 to REC-A,L12-A20,L12 plaster / board closing,-8.0,176
+UPD01 to REC-A,L12-A30,L12 screeds and wet area waterproofing,-8.0,176
+UPD01 to REC-A,L12-A40,L12 tiling and flooring,-8.0,168
+UPD01 to REC-A,L12-A50,"L12 ceilings, paint and joinery",-8.0,168
+UPD01 to REC-A,L12-M30,L12 MEP second fix and fixtures,-9.0,168
+UPD01 to REC-A,L12-A60,L12 final finishes / snagging,-8.0,168
+UPD01 to REC-A,L13-M10,L13 MEP first fix / rough-in,-8.0,120
+UPD01 to REC-A,L13-M20,L13 MEP rough-in pressure / continuity tests,-8.0,120
+UPD01 to REC-A,L13-A10,L13 partitions and wall framing,-8.0,136
+UPD01 to REC-A,L13-A20,L13 plaster / board closing,-8.0,120
+UPD01 to REC-A,L13-A30,L13 screeds and wet area waterproofing,-8.0,120
+UPD01 to REC-A,L13-A40,L13 tiling and flooring,-8.0,0
+UPD01 to REC-A,L13-A50,"L13 ceilings, paint and joinery",-8.0,0
+UPD01 to REC-A,L13-M30,L13 MEP second fix and fixtures,-8.0,0
+UPD01 to REC-A,L13-A60,L13 final finishes / snagging,-8.0,0
+UPD01 to REC-A,L14-M10,L14 MEP first fix / rough-in,-8.0,64
+UPD01 to REC-A,L14-M20,L14 MEP rough-in pressure / continuity tests,-9.0,64
+UPD01 to REC-A,L14-A10,L14 partitions and wall framing,-8.0,80
+UPD01 to REC-A,L14-A20,L14 plaster / board closing,-8.0,64
+UPD01 to REC-A,L14-A30,L14 screeds and wet area waterproofing,-9.0,64
+UPD01 to REC-A,L14-A40,L14 tiling and flooring,-8.0,0
+UPD01 to REC-A,L14-A50,"L14 ceilings, paint and joinery",-8.0,0
+UPD01 to REC-A,L14-M30,L14 MEP second fix and fixtures,-8.0,0
+UPD01 to REC-A,L14-A60,L14 final finishes / snagging,-8.0,0
+UPD01 to REC-A,L15-M10,L15 MEP first fix / rough-in,-8.0,8
+UPD01 to REC-A,L15-M20,L15 MEP rough-in pressure / continuity tests,-8.0,8
+UPD01 to REC-A,L15-A10,L15 partitions and wall framing,-8.0,24
+UPD01 to REC-A,L15-A20,L15 plaster / board closing,-8.0,8
+UPD01 to REC-A,L15-A30,L15 screeds and wet area waterproofing,-8.0,8
+UPD01 to REC-A,L15-A40,L15 tiling and flooring,-8.0,0
+UPD01 to REC-A,L15-A50,"L15 ceilings, paint and joinery",-8.0,0
+UPD01 to REC-A,L15-M30,L15 MEP second fix and fixtures,-8.0,0
+UPD01 to REC-A,L15-A60,L15 final finishes / snagging,-8.0,0
+UPD01 to REC-A,COM-010,Lobby and common corridor finishes,-8.0,1424
+UPD01 to REC-A,COM-020,Staircase finishes and handrails,-8.0,528
+UPD01 to REC-A,LFT-010,Lift shaft survey and guide rail installation,-8.0,192
+UPD01 to REC-A,LFT-020,Lift equipment installation,-8.0,192
+UPD01 to REC-A,LFT-030,Lift testing and authority inspection,-8.0,192
+UPD01 to REC-A,EXT-010,External drainage and utility tie-ins,-8.0,1232
+UPD01 to REC-A,EXT-020,"External paving, access and landscaping",-8.0,344
+UPD01 to REC-A,TST-010,MEP precommissioning and flushing,-8.0,168
+UPD01 to REC-A,TST-020,Integrated MEP functional testing,-11.0,0
+UPD01 to REC-A,TST-030,Fire / life safety integrated test and inspection,-12.0,0
+UPD01 to REC-A,TST-040,Authority inspections and occupancy approvals,-11.0,0
+UPD01 to REC-A,TST-050,"Final snag closeout, O&M manuals and training",-15.0,0
+UPD01 to REC-A,M-HANDOVER,Practical Completion / Handover,-15.0,0
+UPD01 to REC-B,M-START,Project Commencement,0.0,
+UPD01 to REC-B,PRE-010,Construction drawings / design coordination,0.0,
+UPD01 to REC-B,PRE-020,Permits and authority mobilization approvals,0.0,
+UPD01 to REC-B,PRE-030,Site mobilization and temporary facilities,0.0,
+UPD01 to REC-B,PRE-040,Survey control and site setting out,0.0,
+UPD01 to REC-B,PRE-050,"HSE, QA/QC and method statement approvals",0.0,
+UPD01 to REC-B,PRE-060,Long-lead equipment submittals and procurement,0.0,1552
+UPD01 to REC-B,PRE-070,Facade system shop drawings and procurement,0.0,1648
+UPD01 to REC-B,EXC-010,Site clearing and utility investigation,0.0,
+UPD01 to REC-B,EXC-020,Excavation support / shoring installation,0.0,0
+UPD01 to REC-B,EXC-030,Excavation to basement 1,0.0,0
+UPD01 to REC-B,EXC-040,Excavation to basement 2 and dewatering,0.0,0
+UPD01 to REC-B,EXC-050,Formation inspection and soil acceptance,0.0,0
+UPD01 to REC-B,SUB-010,Blinding concrete and foundation layout,0.0,0
+UPD01 to REC-B,SUB-020,"Raft reinforcement, embeds and formwork",0.0,0
+UPD01 to REC-B,SUB-030,Raft pre-pour inspection,0.0,0
+UPD01 to REC-B,SUB-040,Raft concrete pour and curing / strength release,0.0,0
+UPD01 to REC-B,B2-010,Basement 2 columns and walls,0.0,0
+UPD01 to REC-B,B2-020,Basement 2 slab formwork and reinforcement,0.0,0
+UPD01 to REC-B,B2-030,Basement 2 MEP sleeves and pre-pour inspection,0.0,0
+UPD01 to REC-B,B2-040,Basement 2 slab pour and strength release,0.0,0
+UPD01 to REC-B,B1-010,Basement 1 columns and walls,0.0,0
+UPD01 to REC-B,B1-020,Basement 1 slab formwork and reinforcement,0.0,0
+UPD01 to REC-B,B1-030,Basement 1 MEP sleeves and pre-pour inspection,0.0,0
+UPD01 to REC-B,B1-040,Basement 1 slab pour and strength release,0.0,0
+UPD01 to REC-B,SUB-090,Basement external waterproofing and protection,0.0,1208
+UPD01 to REC-B,SUB-100,Basement backfill and compaction,0.0,1208
+UPD01 to REC-B,GF-010,Ground floor columns and core walls,0.0,0
+UPD01 to REC-B,GF-020,Ground floor slab formwork and reinforcement,0.0,0
+UPD01 to REC-B,GF-030,Ground floor embedded services / inspection,0.0,0
+UPD01 to REC-B,GF-040,Ground floor concrete pour and release,0.0,0
+UPD01 to REC-B,S01-010,L01 vertical elements / core,0.0,0
+UPD01 to REC-B,S01-020,L01 slab formwork and reinforcement,0.0,0
+UPD01 to REC-B,S01-030,L01 MEP embeds and pre-pour inspection,0.0,0
+UPD01 to REC-B,S01-040,L01 slab concrete and workface release,0.0,0
+UPD01 to REC-B,S02-010,L02 vertical elements / core,0.0,0
+UPD01 to REC-B,S02-020,L02 slab formwork and reinforcement,0.0,0
+UPD01 to REC-B,S02-030,L02 MEP embeds and pre-pour inspection,0.0,0
+UPD01 to REC-B,S02-040,L02 slab concrete and workface release,0.0,0
+UPD01 to REC-B,S03-010,L03 vertical elements / core,0.0,0
+UPD01 to REC-B,S03-020,L03 slab formwork and reinforcement,0.0,0
+UPD01 to REC-B,S03-030,L03 MEP embeds and pre-pour inspection,0.0,0
+UPD01 to REC-B,S03-040,L03 slab concrete and workface release,0.0,0
+UPD01 to REC-B,S04-010,L04 vertical elements / core,0.0,0
+UPD01 to REC-B,S04-020,L04 slab formwork and reinforcement,0.0,0
+UPD01 to REC-B,S04-030,L04 MEP embeds and pre-pour inspection,0.0,0
+UPD01 to REC-B,S04-040,L04 slab concrete and workface release,0.0,0
+UPD01 to REC-B,S05-010,L05 vertical elements / core,0.0,0
+UPD01 to REC-B,S05-020,L05 slab formwork and reinforcement,0.0,0
+UPD01 to REC-B,S05-030,L05 MEP embeds and pre-pour inspection,0.0,0
+UPD01 to REC-B,S05-040,L05 slab concrete and workface release,0.0,0
+UPD01 to REC-B,S06-010,L06 vertical elements / core,0.0,0
+UPD01 to REC-B,S06-020,L06 slab formwork and reinforcement,0.0,0
+UPD01 to REC-B,S06-030,L06 MEP embeds and pre-pour inspection,0.0,0
+UPD01 to REC-B,S06-040,L06 slab concrete and workface release,0.0,0
+UPD01 to REC-B,S07-010,L07 vertical elements / core,0.0,0
+UPD01 to REC-B,S07-020,L07 slab formwork and reinforcement,0.0,0
+UPD01 to REC-B,S07-030,L07 MEP embeds and pre-pour inspection,0.0,0
+UPD01 to REC-B,S07-040,L07 slab concrete and workface release,0.0,0
+UPD01 to REC-B,S08-010,L08 vertical elements / core,0.0,0
+UPD01 to REC-B,S08-020,L08 slab formwork and reinforcement,0.0,0
+UPD01 to REC-B,S08-030,L08 MEP embeds and pre-pour inspection,0.0,0
+UPD01 to REC-B,S08-040,L08 slab concrete and workface release,0.0,0
+UPD01 to REC-B,S09-010,L09 vertical elements / core,0.0,0
+UPD01 to REC-B,S09-020,L09 slab formwork and reinforcement,0.0,0
+UPD01 to REC-B,S09-030,L09 MEP embeds and pre-pour inspection,0.0,0
+UPD01 to REC-B,S09-040,L09 slab concrete and workface release,0.0,0
+UPD01 to REC-B,S10-010,L10 vertical elements / core,0.0,0
+UPD01 to REC-B,S10-020,L10 slab formwork and reinforcement,0.0,0
+UPD01 to REC-B,S10-030,L10 MEP embeds and pre-pour inspection,0.0,0
+UPD01 to REC-B,S10-040,L10 slab concrete and workface release,0.0,0
+UPD01 to REC-B,S11-010,L11 vertical elements / core,0.0,0
+UPD01 to REC-B,S11-020,L11 slab formwork and reinforcement,0.0,0
+UPD01 to REC-B,S11-030,L11 MEP embeds and pre-pour inspection,0.0,0
+UPD01 to REC-B,S11-040,L11 slab concrete and workface release,0.0,0
+UPD01 to REC-B,S12-010,L12 vertical elements / core,0.0,0
+UPD01 to REC-B,S12-020,L12 slab formwork and reinforcement,0.0,0
+UPD01 to REC-B,S12-030,L12 MEP embeds and pre-pour inspection,0.0,0
+UPD01 to REC-B,S12-040,L12 slab concrete and workface release,0.0,0
+UPD01 to REC-B,S13-010,L13 vertical elements / core,0.0,0
+UPD01 to REC-B,S13-020,L13 slab formwork and reinforcement,0.0,0
+UPD01 to REC-B,S13-030,L13 MEP embeds and pre-pour inspection,0.0,0
+UPD01 to REC-B,S13-040,L13 slab concrete and workface release,0.0,0
+UPD01 to REC-B,S14-010,L14 vertical elements / core,0.0,0
+UPD01 to REC-B,S14-020,L14 slab formwork and reinforcement,0.0,0
+UPD01 to REC-B,S14-030,L14 MEP embeds and pre-pour inspection,0.0,0
+UPD01 to REC-B,S14-040,L14 slab concrete and workface release,0.0,0
+UPD01 to REC-B,S15-010,L15 vertical elements / core,0.0,0
+UPD01 to REC-B,S15-020,L15 slab formwork and reinforcement,0.0,0
+UPD01 to REC-B,S15-030,L15 MEP embeds and pre-pour inspection,0.0,0
+UPD01 to REC-B,S15-040,L15 slab concrete and workface release,0.0,0
+UPD01 to REC-B,RF-010,"Roof slab formwork, reinforcement and embeds",0.0,168
+UPD01 to REC-B,RF-020,Roof slab pour and structural release,0.0,168
+UPD01 to REC-B,M-STRUCT,Structure Complete,0.0,168
+UPD01 to REC-B,RF-030,"Roof falls, waterproofing and insulation",0.0,216
+UPD01 to REC-B,RF-040,Roof waterproofing flood test and protection,0.0,216
+UPD01 to REC-B,ENV-01-010,Facade brackets and substrate L01-L03,0.0,672
+UPD01 to REC-B,ENV-01-020,Facade glazing / cladding L01-L03,0.0,672
+UPD01 to REC-B,ENV-01-030,Facade sealants and water testing L01-L03,0.0,672
+UPD01 to REC-B,ENV-02-010,Facade brackets and substrate L04-L06,0.0,504
+UPD01 to REC-B,ENV-02-020,Facade glazing / cladding L04-L06,0.0,504
+UPD01 to REC-B,ENV-02-030,Facade sealants and water testing L04-L06,0.0,504
+UPD01 to REC-B,ENV-03-010,Facade brackets and substrate L07-L09,0.0,336
+UPD01 to REC-B,ENV-03-020,Facade glazing / cladding L07-L09,0.0,336
+UPD01 to REC-B,ENV-03-030,Facade sealants and water testing L07-L09,0.0,336
+UPD01 to REC-B,ENV-04-010,Facade brackets and substrate L10-L12,0.0,168
+UPD01 to REC-B,ENV-04-020,Facade glazing / cladding L10-L12,0.0,168
+UPD01 to REC-B,ENV-04-030,Facade sealants and water testing L10-L12,0.0,168
+UPD01 to REC-B,ENV-05-010,Facade brackets and substrate L13-L15,0.0,0
+UPD01 to REC-B,ENV-05-020,Facade glazing / cladding L13-L15,0.0,0
+UPD01 to REC-B,ENV-05-030,Facade sealants and water testing L13-L15,0.0,0
+UPD01 to REC-B,M-ENVELOPE,Building Envelope Complete,0.0,208
+UPD01 to REC-B,MEP-010,MEP coordinated shop drawings / builders work,0.0,1936
+UPD01 to REC-B,MEP-020,Main electrical and plumbing risers,0.0,1032
+UPD01 to REC-B,MEP-030,MEP equipment delivery and plant room readiness,0.0,976
+UPD01 to REC-B,MEP-040,Install main plant and electrical switchgear,0.0,976
+UPD01 to REC-B,MEP-050,Main distribution pipework and cable containment,0.0,976
+UPD01 to REC-B,L01-M10,L01 MEP first fix / rough-in,0.0,792
+UPD01 to REC-B,L01-M20,L01 MEP rough-in pressure / continuity tests,0.0,792
+UPD01 to REC-B,L01-A10,L01 partitions and wall framing,0.0,808
+UPD01 to REC-B,L01-A20,L01 plaster / board closing,0.0,792
+UPD01 to REC-B,L01-A30,L01 screeds and wet area waterproofing,0.0,792
+UPD01 to REC-B,L01-A40,L01 tiling and flooring,0.0,672
+UPD01 to REC-B,L01-A50,"L01 ceilings, paint and joinery",0.0,672
+UPD01 to REC-B,L01-M30,L01 MEP second fix and fixtures,0.0,672
+UPD01 to REC-B,L01-A60,L01 final finishes / snagging,0.0,672
+UPD01 to REC-B,L02-M10,L02 MEP first fix / rough-in,0.0,736
+UPD01 to REC-B,L02-M20,L02 MEP rough-in pressure / continuity tests,0.0,736
+UPD01 to REC-B,L02-A10,L02 partitions and wall framing,0.0,752
+UPD01 to REC-B,L02-A20,L02 plaster / board closing,0.0,736
+UPD01 to REC-B,L02-A30,L02 screeds and wet area waterproofing,0.0,736
+UPD01 to REC-B,L02-A40,L02 tiling and flooring,0.0,672
+UPD01 to REC-B,L02-A50,"L02 ceilings, paint and joinery",0.0,672
+UPD01 to REC-B,L02-M30,L02 MEP second fix and fixtures,0.0,672
+UPD01 to REC-B,L02-A60,L02 final finishes / snagging,0.0,672
+UPD01 to REC-B,L03-M10,L03 MEP first fix / rough-in,0.0,680
+UPD01 to REC-B,L03-M20,L03 MEP rough-in pressure / continuity tests,0.0,680
+UPD01 to REC-B,L03-A10,L03 partitions and wall framing,0.0,696
+UPD01 to REC-B,L03-A20,L03 plaster / board closing,0.0,680
+UPD01 to REC-B,L03-A30,L03 screeds and wet area waterproofing,0.0,680
+UPD01 to REC-B,L03-A40,L03 tiling and flooring,0.0,672
+UPD01 to REC-B,L03-A50,"L03 ceilings, paint and joinery",0.0,672
+UPD01 to REC-B,L03-M30,L03 MEP second fix and fixtures,0.0,672
+UPD01 to REC-B,L03-A60,L03 final finishes / snagging,0.0,672
+UPD01 to REC-B,L04-M10,L04 MEP first fix / rough-in,0.0,624
+UPD01 to REC-B,L04-M20,L04 MEP rough-in pressure / continuity tests,0.0,624
+UPD01 to REC-B,L04-A10,L04 partitions and wall framing,0.0,640
+UPD01 to REC-B,L04-A20,L04 plaster / board closing,0.0,624
+UPD01 to REC-B,L04-A30,L04 screeds and wet area waterproofing,0.0,624
+UPD01 to REC-B,L04-A40,L04 tiling and flooring,0.0,504
+UPD01 to REC-B,L04-A50,"L04 ceilings, paint and joinery",0.0,504
+UPD01 to REC-B,L04-M30,L04 MEP second fix and fixtures,0.0,504
+UPD01 to REC-B,L04-A60,L04 final finishes / snagging,0.0,504
+UPD01 to REC-B,L05-M10,L05 MEP first fix / rough-in,0.0,568
+UPD01 to REC-B,L05-M20,L05 MEP rough-in pressure / continuity tests,0.0,568
+UPD01 to REC-B,L05-A10,L05 partitions and wall framing,0.0,584
+UPD01 to REC-B,L05-A20,L05 plaster / board closing,0.0,568
+UPD01 to REC-B,L05-A30,L05 screeds and wet area waterproofing,0.0,568
+UPD01 to REC-B,L05-A40,L05 tiling and flooring,0.0,504
+UPD01 to REC-B,L05-A50,"L05 ceilings, paint and joinery",0.0,504
+UPD01 to REC-B,L05-M30,L05 MEP second fix and fixtures,0.0,504
+UPD01 to REC-B,L05-A60,L05 final finishes / snagging,0.0,504
+UPD01 to REC-B,L06-M10,L06 MEP first fix / rough-in,0.0,512
+UPD01 to REC-B,L06-M20,L06 MEP rough-in pressure / continuity tests,0.0,512
+UPD01 to REC-B,L06-A10,L06 partitions and wall framing,0.0,528
+UPD01 to REC-B,L06-A20,L06 plaster / board closing,0.0,512
+UPD01 to REC-B,L06-A30,L06 screeds and wet area waterproofing,0.0,512
+UPD01 to REC-B,L06-A40,L06 tiling and flooring,0.0,504
+UPD01 to REC-B,L06-A50,"L06 ceilings, paint and joinery",0.0,504
+UPD01 to REC-B,L06-M30,L06 MEP second fix and fixtures,0.0,504
+UPD01 to REC-B,L06-A60,L06 final finishes / snagging,0.0,504
+UPD01 to REC-B,L07-M10,L07 MEP first fix / rough-in,0.0,456
+UPD01 to REC-B,L07-M20,L07 MEP rough-in pressure / continuity tests,0.0,456
+UPD01 to REC-B,L07-A10,L07 partitions and wall framing,0.0,472
+UPD01 to REC-B,L07-A20,L07 plaster / board closing,0.0,456
+UPD01 to REC-B,L07-A30,L07 screeds and wet area waterproofing,0.0,456
+UPD01 to REC-B,L07-A40,L07 tiling and flooring,0.0,336
+UPD01 to REC-B,L07-A50,"L07 ceilings, paint and joinery",0.0,336
+UPD01 to REC-B,L07-M30,L07 MEP second fix and fixtures,0.0,336
+UPD01 to REC-B,L07-A60,L07 final finishes / snagging,0.0,336
+UPD01 to REC-B,L08-M10,L08 MEP first fix / rough-in,0.0,400
+UPD01 to REC-B,L08-M20,L08 MEP rough-in pressure / continuity tests,0.0,400
+UPD01 to REC-B,L08-A10,L08 partitions and wall framing,0.0,416
+UPD01 to REC-B,L08-A20,L08 plaster / board closing,0.0,400
+UPD01 to REC-B,L08-A30,L08 screeds and wet area waterproofing,0.0,400
+UPD01 to REC-B,L08-A40,L08 tiling and flooring,0.0,336
+UPD01 to REC-B,L08-A50,"L08 ceilings, paint and joinery",0.0,336
+UPD01 to REC-B,L08-M30,L08 MEP second fix and fixtures,0.0,336
+UPD01 to REC-B,L08-A60,L08 final finishes / snagging,0.0,336
+UPD01 to REC-B,L09-M10,L09 MEP first fix / rough-in,0.0,344
+UPD01 to REC-B,L09-M20,L09 MEP rough-in pressure / continuity tests,0.0,344
+UPD01 to REC-B,L09-A10,L09 partitions and wall framing,0.0,360
+UPD01 to REC-B,L09-A20,L09 plaster / board closing,0.0,344
+UPD01 to REC-B,L09-A30,L09 screeds and wet area waterproofing,0.0,344
+UPD01 to REC-B,L09-A40,L09 tiling and flooring,0.0,336
+UPD01 to REC-B,L09-A50,"L09 ceilings, paint and joinery",0.0,336
+UPD01 to REC-B,L09-M30,L09 MEP second fix and fixtures,0.0,336
+UPD01 to REC-B,L09-A60,L09 final finishes / snagging,0.0,336
+UPD01 to REC-B,L10-M10,L10 MEP first fix / rough-in,0.0,288
+UPD01 to REC-B,L10-M20,L10 MEP rough-in pressure / continuity tests,0.0,288
+UPD01 to REC-B,L10-A10,L10 partitions and wall framing,0.0,304
+UPD01 to REC-B,L10-A20,L10 plaster / board closing,0.0,288
+UPD01 to REC-B,L10-A30,L10 screeds and wet area waterproofing,0.0,288
+UPD01 to REC-B,L10-A40,L10 tiling and flooring,0.0,168
+UPD01 to REC-B,L10-A50,"L10 ceilings, paint and joinery",0.0,168
+UPD01 to REC-B,L10-M30,L10 MEP second fix and fixtures,0.0,168
+UPD01 to REC-B,L10-A60,L10 final finishes / snagging,0.0,168
+UPD01 to REC-B,L11-M10,L11 MEP first fix / rough-in,0.0,232
+UPD01 to REC-B,L11-M20,L11 MEP rough-in pressure / continuity tests,0.0,232
+UPD01 to REC-B,L11-A10,L11 partitions and wall framing,0.0,248
+UPD01 to REC-B,L11-A20,L11 plaster / board closing,0.0,232
+UPD01 to REC-B,L11-A30,L11 screeds and wet area waterproofing,0.0,232
+UPD01 to REC-B,L11-A40,L11 tiling and flooring,0.0,168
+UPD01 to REC-B,L11-A50,"L11 ceilings, paint and joinery",0.0,168
+UPD01 to REC-B,L11-M30,L11 MEP second fix and fixtures,0.0,168
+UPD01 to REC-B,L11-A60,L11 final finishes / snagging,0.0,168
+UPD01 to REC-B,L12-M10,L12 MEP first fix / rough-in,0.0,176
+UPD01 to REC-B,L12-M20,L12 MEP rough-in pressure / continuity tests,0.0,176
+UPD01 to REC-B,L12-A10,L12 partitions and wall framing,0.0,192
+UPD01 to REC-B,L12-A20,L12 plaster / board closing,0.0,176
+UPD01 to REC-B,L12-A30,L12 screeds and wet area waterproofing,0.0,176
+UPD01 to REC-B,L12-A40,L12 tiling and flooring,0.0,168
+UPD01 to REC-B,L12-A50,"L12 ceilings, paint and joinery",0.0,168
+UPD01 to REC-B,L12-M30,L12 MEP second fix and fixtures,0.0,168
+UPD01 to REC-B,L12-A60,L12 final finishes / snagging,0.0,168
+UPD01 to REC-B,L13-M10,L13 MEP first fix / rough-in,0.0,120
+UPD01 to REC-B,L13-M20,L13 MEP rough-in pressure / continuity tests,0.0,120
+UPD01 to REC-B,L13-A10,L13 partitions and wall framing,0.0,136
+UPD01 to REC-B,L13-A20,L13 plaster / board closing,0.0,120
+UPD01 to REC-B,L13-A30,L13 screeds and wet area waterproofing,0.0,120
+UPD01 to REC-B,L13-A40,L13 tiling and flooring,0.0,0
+UPD01 to REC-B,L13-A50,"L13 ceilings, paint and joinery",0.0,0
+UPD01 to REC-B,L13-M30,L13 MEP second fix and fixtures,0.0,0
+UPD01 to REC-B,L13-A60,L13 final finishes / snagging,0.0,0
+UPD01 to REC-B,L14-M10,L14 MEP first fix / rough-in,0.0,64
+UPD01 to REC-B,L14-M20,L14 MEP rough-in pressure / continuity tests,0.0,64
+UPD01 to REC-B,L14-A10,L14 partitions and wall framing,0.0,80
+UPD01 to REC-B,L14-A20,L14 plaster / board closing,0.0,64
+UPD01 to REC-B,L14-A30,L14 screeds and wet area waterproofing,0.0,64
+UPD01 to REC-B,L14-A40,L14 tiling and flooring,0.0,0
+UPD01 to REC-B,L14-A50,"L14 ceilings, paint and joinery",0.0,0
+UPD01 to REC-B,L14-M30,L14 MEP second fix and fixtures,0.0,0
+UPD01 to REC-B,L14-A60,L14 final finishes / snagging,0.0,0
+UPD01 to REC-B,L15-M10,L15 MEP first fix / rough-in,0.0,8
+UPD01 to REC-B,L15-M20,L15 MEP rough-in pressure / continuity tests,0.0,8
+UPD01 to REC-B,L15-A10,L15 partitions and wall framing,0.0,24
+UPD01 to REC-B,L15-A20,L15 plaster / board closing,0.0,8
+UPD01 to REC-B,L15-A30,L15 screeds and wet area waterproofing,0.0,8
+UPD01 to REC-B,L15-A40,L15 tiling and flooring,0.0,0
+UPD01 to REC-B,L15-A50,"L15 ceilings, paint and joinery",0.0,0
+UPD01 to REC-B,L15-M30,L15 MEP second fix and fixtures,0.0,0
+UPD01 to REC-B,L15-A60,L15 final finishes / snagging,0.0,0
+UPD01 to REC-B,COM-010,Lobby and common corridor finishes,0.0,1360
+UPD01 to REC-B,COM-020,Staircase finishes and handrails,0.0,464
+UPD01 to REC-B,LFT-010,Lift shaft survey and guide rail installation,0.0,168
+UPD01 to REC-B,LFT-020,Lift equipment installation,0.0,168
+UPD01 to REC-B,LFT-030,Lift testing and authority inspection,0.0,168
+UPD01 to REC-B,EXT-010,External drainage and utility tie-ins,0.0,1208
+UPD01 to REC-B,EXT-020,"External paving, access and landscaping",0.0,320
+UPD01 to REC-B,TST-010,MEP precommissioning and flushing,0.0,208
+UPD01 to REC-B,TST-020,Integrated MEP functional testing,0.0,0
+UPD01 to REC-B,TST-030,Fire / life safety integrated test and inspection,-7.0,0
+UPD01 to REC-B,TST-040,Authority inspections and occupancy approvals,-7.0,0
+UPD01 to REC-B,TST-050,"Final snag closeout, O&M manuals and training",-13.0,0
+UPD01 to REC-B,M-HANDOVER,Practical Completion / Handover,-13.0,0

@@ -1,0 +1,5 @@
+Scenario,Activity_ID,Activity_Name,Update_Duration_Hours,Recovery_Duration_Hours,Duration_Change_Hours
+Recovery A,EXC-030,Excavation to basement 1,96.0,80.0,-16.0
+Recovery A,EXC-040,Excavation to basement 2 and dewatering,120.0,104.0,-16.0
+Recovery A,TST-020,Integrated MEP functional testing,160.0,136.0,-24.0
+Recovery A,TST-050,"Final snag closeout, O&M manuals and training",120.0,96.0,-24.0

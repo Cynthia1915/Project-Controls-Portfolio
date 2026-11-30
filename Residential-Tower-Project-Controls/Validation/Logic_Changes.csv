@@ -1,0 +1,8 @@
+Scenario,Change,Predecessor_ID,Successor_ID,Relationship_Type,Lag_Hours
+Recovery B,Added,TST-010,TST-020,PR_SS,80.0
+Recovery B,Added,TST-020,TST-030,PR_SS,112.0
+Recovery B,Added,TST-040,M-HANDOVER,PR_FS,0.0
+Recovery B,Added,TST-040,TST-050,PR_SS,80.0
+Recovery B,Removed,TST-010,TST-020,PR_FS,0.0
+Recovery B,Removed,TST-020,TST-030,PR_FS,0.0
+Recovery B,Removed,TST-040,TST-050,PR_FS,0.0

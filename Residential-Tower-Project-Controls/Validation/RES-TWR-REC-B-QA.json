@@ -1,0 +1,61 @@
+{
+  "summary": {
+    "project_id": "RES-TWR-REC-B",
+    "data_date": "2027-03-01 00:00",
+    "activities": 265,
+    "relationships": 363,
+    "relationship_types": {
+      "PR_FS": 360,
+      "PR_SS": 3
+    },
+    "positive_lag_links": 3,
+    "negative_lag_links": 0,
+    "activity_statuses": {
+      "TK_Complete": 7,
+      "TK_Active": 3,
+      "TK_NotStart": 255
+    },
+    "wbs_elements": 66,
+    "expense_records": 0,
+    "target_expense_cost": 0,
+    "actual_expense_cost": 0,
+    "checks": {
+      "POSITIVE_LAG_REVIEW": 3,
+      "OPEN_START": 1,
+      "OPEN_FINISH": 1
+    },
+    "limitations": "Read-only structural checks. No P6 rescheduling, resource leveling, driving-path or earned-value verification."
+  },
+  "findings": [
+    {
+      "check": "POSITIVE_LAG_REVIEW",
+      "severity": "REVIEW",
+      "activity_id": "TST-020",
+      "detail": "PR_SS lag=80.0 hours; predecessor task_id=105184"
+    },
+    {
+      "check": "POSITIVE_LAG_REVIEW",
+      "severity": "REVIEW",
+      "activity_id": "TST-030",
+      "detail": "PR_SS lag=112.0 hours; predecessor task_id=105185"
+    },
+    {
+      "check": "POSITIVE_LAG_REVIEW",
+      "severity": "REVIEW",
+      "activity_id": "TST-050",
+      "detail": "PR_SS lag=80.0 hours; predecessor task_id=105187"
+    },
+    {
+      "check": "OPEN_START",
+      "severity": "REVIEW",
+      "activity_id": "M-START",
+      "detail": "No predecessor"
+    },
+    {
+      "check": "OPEN_FINISH",
+      "severity": "REVIEW",
+      "activity_id": "M-HANDOVER",
+      "detail": "No successor"
+    }
+  ]
+}

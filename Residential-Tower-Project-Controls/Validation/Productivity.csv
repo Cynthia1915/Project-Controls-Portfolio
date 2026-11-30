@@ -1,0 +1,5 @@
+Activity,Hours_before,Hours_after,Required_output_increase_pct
+EXC-030,96.0,80.0,20.0
+EXC-040,120.0,104.0,15.4
+TST-020,160.0,136.0,17.6
+TST-050,120.0,96.0,25.0

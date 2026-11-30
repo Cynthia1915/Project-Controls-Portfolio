@@ -1,0 +1,41 @@
+{
+  "summary": {
+    "project_id": "RES-TWR-UPD01",
+    "data_date": "2027-03-01 00:00",
+    "activities": 265,
+    "relationships": 362,
+    "relationship_types": {
+      "PR_FS": 362
+    },
+    "positive_lag_links": 0,
+    "negative_lag_links": 0,
+    "activity_statuses": {
+      "TK_Complete": 7,
+      "TK_Active": 3,
+      "TK_NotStart": 255
+    },
+    "wbs_elements": 66,
+    "expense_records": 0,
+    "target_expense_cost": 0,
+    "actual_expense_cost": 0,
+    "checks": {
+      "OPEN_START": 1,
+      "OPEN_FINISH": 1
+    },
+    "limitations": "Read-only structural checks. No P6 rescheduling, resource leveling, driving-path or earned-value verification."
+  },
+  "findings": [
+    {
+      "check": "OPEN_START",
+      "severity": "REVIEW",
+      "activity_id": "M-START",
+      "detail": "No predecessor"
+    },
+    {
+      "check": "OPEN_FINISH",
+      "severity": "REVIEW",
+      "activity_id": "M-HANDOVER",
+      "detail": "No successor"
+    }
+  ]
+}
