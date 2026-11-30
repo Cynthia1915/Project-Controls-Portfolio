@@ -5,6 +5,8 @@
 
 [Open the management decision dashboard](Decision-dashboard.html)
 
+The executive dashboard includes a recovery selector, milestone timeline, productivity comparison and an illustrative time-cost calculator.
+
 ### Primavera P6 · Schedule Assurance · Recovery Strategy · Python Automation · Executive Decision Support
 
 **Portfolio case study | Simulated 15-story residential tower with two basement levels**

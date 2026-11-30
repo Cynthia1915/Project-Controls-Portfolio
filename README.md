@@ -2,6 +2,8 @@
 
 I am a civil engineer and project coordinator with a master's in Engineering Management. In these two independent, simulated case studies, I use Primavera P6, Python and earned value analysis to answer two management questions: which recovery plan is worth funding, and when should a stable milestone forecast trigger a cost review?
 
+[Open the recruiter portfolio and executive dashboards](https://cynthia1915.github.io/Project-Controls-Portfolio/)
+
 ## Residential Tower | Choosing a recovery plan
 
 A 265-activity tower schedule forecasts handover 18 days late. A calendar-based check reproduces the baseline finish. Five remaining-duration edits explain all 255 earlier activity finishes in Recovery A. The decision turns on one shoring estimate: A finishes May 16 if the estimate holds, or May 19 if it does not. The resequencing alternative finishes May 18. Validate shoring productivity and price the alternatives before committing crews.
@@ -20,7 +22,7 @@ Two reporting periods forecast the same readiness date, four days beyond baselin
 
 ## View the dashboards
 
-Use GitHub's **Code > Download ZIP**, extract the archive and open [index.html](index.html) in a browser. Both dashboards run offline. The root XER files are retained for existing links. The reproducible tower analysis reads the copies under the tower case study. Public copies use a generic export account label.
+Use GitHub's **Code > Download ZIP**, extract the archive and open [index.html](index.html) in a browser. Both dashboards run offline after extracting the complete archive, including the shared assets folder. Use the tower recovery selector and illustrative time-cost inputs to compare decisions. The data-center period and work-package selectors read the reporting workbook values embedded by rebuild.py. The root XER files are retained for existing links. The reproducible tower analysis reads the copies under the tower case study. Public copies use a generic export account label.
 
 ## Reproduce the analysis
 

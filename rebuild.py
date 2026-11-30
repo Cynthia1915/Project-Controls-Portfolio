@@ -8,6 +8,7 @@ from html import escape
 from pathlib import Path
 from statistics import median
 from openpyxl import load_workbook
+from portfolio_presentation import render as dashboard
 
 root = Path(__file__).resolve().parent
 dc = root / "Hyperscale-Data-Center"
@@ -23,17 +24,34 @@ def save(folder, name, rows):
         writer.writeheader()
         writer.writerows(rows)
 
+LABELS = {
+    "Project_ID": "Scenario ID", "Scheduled_Finish": "Modeled handover",
+    "In_Progress": "In progress", "Not_Started": "Not started",
+    "Nonpositive_Float_Activities": "Activities at zero or negative float",
+    "Delay_vs_Baseline_Calendar_Days": "Delay vs. baseline (calendar days)",
+    "Recovery_vs_Update_Calendar_Days": "Recovery vs. update (calendar days)",
+    "Hours_before": "Update remaining hours", "Hours_after": "Recovery remaining hours",
+    "Required_output_increase_pct": "Required output increase (%)",
+    "shift_calendar_days": "Finish movement (calendar days)",
+    "float_hours": "Exported float (hours)", "EAC_USDm": "EAC (USD million)",
+    "ETC_USDm": "ETC (USD million)", "RFS": "Readiness for service",
+}
+
+
+def display(key, value):
+    if key in {"Scheduled_Finish", "RFS"}:
+        return datetime.fromisoformat(value).strftime("%d %b %Y")
+    if key in {"EAC_USDm", "ETC_USDm"}:
+        return f"{value:,.3f}"
+    return str(value) if value != "" else "Not applicable"
+
+
 def table(rows):
-    return "<div class=scroll tabindex=0><table><thead><tr>" + "".join("<th>"+escape(str(k))+"</th>" for k in rows[0]) + "</tr></thead><tbody>" + "".join("<tr>"+"".join("<td>"+escape(str(v))+"</td>" for v in row.values())+"</tr>" for row in rows)+"</tbody></table></div>"
+    return "<div class=scroll tabindex=0><table><thead><tr>" + "".join("<th>"+escape(LABELS.get(k, k.replace("_", " ").capitalize()))+"</th>" for k in rows[0]) + "</tr></thead><tbody>" + "".join("<tr>"+"".join("<td>"+escape(display(k,v))+"</td>" for k,v in row.items())+"</tr>" for row in rows)+"</tbody></table></div>"
 
 def bars(rows, label, value, unit):
     maximum=max(float(r[value]) for r in rows) or 1
     return "".join(f'<div style="margin:10px 0"><strong>{escape(str(r[label]))}</strong> &nbsp; {r[value]:g} {unit}<div style="background:#edf4f2;height:10px"><div style="height:10px;background:#16736b;width:{100*r[value]/maximum:.2f}%"></div></div></div>' for r in rows)
-
-def dashboard(folder,title,subtitle,sections):
-    css="body{max-width:1100px;margin:4% auto;padding:0 3%;font:16px/1.55 system-ui;color:#193247}h1{font-size:2.4rem;line-height:1.12}h2{margin-top:2em;color:#125660}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:.55em;border-bottom:1px solid #cad6da}th{background:#eaf3f2}main{min-width:0}.scroll{overflow-x:auto;max-width:100%}@media(max-width:600px){body{margin:16px}h1{font-size:1.75rem}th,td{padding:.4em}}small{color:#48616c}a{color:#126470}"
-    html=f'<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>{title}</title><style>{css}</style><main><small>INDEPENDENT ENGINEERING CASE STUDY  /  SIMULATED DATA</small><h1>{title}</h1><p>{subtitle}</p>'+''.join(f'<h2>{h}</h2>{body}' for h,body in sections)+'</main>'
-    (folder/"Decision-dashboard.html").write_text(html,encoding="utf-8")
 
 def sheet(book,name):
     rows=iter(book[name].values)
@@ -48,6 +66,7 @@ def dc_analysis():
     comparisons=[]
     trends=[]
     forecasts=[]
+    periods=[]
     for s in summary:
         period=s["Update_ID"]
         rows=[r for r in activities if r["Update_ID"]==period]
@@ -72,6 +91,19 @@ def dc_analysis():
         ]
         for label, formula, value in scenarios:
             forecasts.append(dict(Period=period, Assumption=label, Formula=formula, EAC_USDm=round(value / 1e6, 3)))
+        package_cards = []
+        for w in wbs:
+            b, planned, earned, actual = (w[k] or 0 for k in ("BAC", "PV", "EV", "AC"))
+            package_cards.append(dict(name=w["Level1_WBS"], BAC=b, PV=planned, EV=earned, AC=actual,
+                                 CPI=earned / actual if actual else None,
+                                 SPI=earned / planned if planned else None,
+                                 CV=earned-actual, SV=earned-planned))
+        periods.append(dict(
+            name=period, date=str(s["Data_Date"].date()), finish=str(s["Forecast_Finish"].date()),
+            BAC=bac, PV=pv, EV=ev, AC=ac, CPI=cpi, SPI=spi, CV=ev-ac, SV=ev-pv,
+            EAC=eac, ETC=eac-ac, VAC=bac-eac,
+            packages=package_cards,
+        ))
         workbook_combined = s["EAC_CPI_SPI"]
         combined = bac / (cpi * spi)
         comparisons.append(dict(period=period, metric="EAC_CPI_SPI", source="workbook formula recalculation", calculated=combined, reported=workbook_combined, delta=combined-workbook_combined, tolerance=1))
@@ -89,8 +121,13 @@ def dc_analysis():
         ("Cost forecast sensitivity",table(forecasts)+"<p>Budget is USD 120 million. The primary forecast carries current cost efficiency into remaining work. The workbook CPI/SPI formula applies both indices to the full BAC. The remaining-work sensitivity preserves incurred AC and applies both indices only to unearned budget. The two variants illustrate different assumptions. Neither assigns a probability. <a href='Forecast-sensitivity.csv'>Download the scenario formulas and outputs</a>.</p>"),
         ("Schedule exposure",table(drivers) if drivers else "<p>No nonpositive float rows.</p>"),
         ("Early warnings and action","<p>Both performance indices fell below 1 and declined in February. Cost control should reconcile accruals and remaining-work estimates by WBS before the next forecast. Planning should validate the driving path to RFS-040 and review lag assumptions at design release and integrated testing. Nonpositive float counts identify screening priorities, not causal risk contributions.</p>"),
+        ("Management action register",table([
+            dict(Priority="1",Owner="Cost control",Action="Confirm accrual completeness and remaining-work estimates",Evidence="February AC source gap and CPI decline",Gate="Before next forecast"),
+            dict(Priority="2",Owner="Planning and commissioning",Action="Trace driving links to RFS-040 and verify utility and supplier dates",Evidence="Readiness four days behind baseline; 47 nonpositive-float activities across testing and utility energization",Gate="Before the readiness review"),
+        ])),
         ("Workbook coverage","<p>Update 02 labels 712 activity AC sources available and 96 missing. Missing records contribute zero to the submitted numeric total. Update 01 has no populated AC source-status field. Confirm package completeness before interpreting the forecast as cost assurance.</p>"),
-        ("Assurance and AI-assisted interpretation",f'<p>{exceptions} reconciliation checks require review. <a href="KPI-reconciliation.csv">Download calculations and tolerances</a>. Native P6 expense actuals were reported as zero. This reconciliation tests workbook consistency only.</p><p>Optional analyst prompt: Using only the two displayed periods, quantify the movement in CPI and primary EAC, cite each input, distinguish arithmetic from possible causes, and request evidence for every proposed cause. A controls reviewer signs off on the narrative. No model-generated numerical forecast is used.</p>')])
+        ("Assurance and AI-assisted interpretation",f'<p>{exceptions} reconciliation checks require review. <a href="KPI-reconciliation.csv">Download calculations and tolerances</a>. Native P6 expense actuals were reported as zero. This reconciliation tests workbook consistency only.</p><p>Optional analyst prompt: Using only the two displayed periods, quantify the movement in CPI and primary EAC, cite each input, distinguish arithmetic from possible causes, and request evidence for every proposed cause. A controls reviewer signs off on the narrative. No model-generated numerical forecast is used.</p>')],
+        dict(kind="dc", periods=periods, forecasts=forecasts))
     return trends,exceptions
 
 def tower_analysis():
@@ -135,7 +172,8 @@ def tower_analysis():
         ("Recovery A attribution","<p>Recovery A shortens four target durations by 80 working hours in total. It also cuts remaining shoring work on EXC-020 from 152 to 128 hours. On the common six-day calendar the five remaining-duration edits reproduce all 265 early finishes, including 255 advances. The shoring assumption requires a field basis before authorization. <a href='Validation/Recovery-A-attribution.csv'>Activity-level counterfactual</a>.</p>"),
         ("Productivity required for Recovery A",table(productivity)+"<p>Equivalent scope and working time per shift assumed. Crew-equivalent multiplier equals original duration divided by revised duration at constant labor productivity. Verify site capacity, shifts, plant and inspection coverage.</p>"),
         ("Management decision matrix",table([dict(Criterion="Stored finish / recovery",A="May 16 / 15 days",B="May 18 / 13 days"),dict(Criterion="Schedule credibility",A="255 early finishes explained; verify shoring productivity",B="Four early finishes shift; verify handoffs"),dict(Criterion="Execution risk",A="Crew and plant capacity",B="Concurrent workfaces, testing and safety"),dict(Criterion="Financial gate",A="Obtain incremental compression quote",B="Price supervision and overlap risk")])),
-        ("Time-cost decision","<p>Let D be the avoidable cost per calendar day and CA and CB the incremental costs. Against the update, net benefits are 15D minus CA and 13D minus CB. With the stored dates reproduced, A is financially preferable when CA minus CB is below 2D. At an illustrative D of USD 10,000/day the premium ceiling is USD 20,000. This sensitivity is not a project estimate. A verified budget, earned progress weights, actual cost, crew rates and acceleration quotations are unavailable for tower EVM or a priced implementation decision.</p>")])
+        ("Time-cost decision","<p>Let D be the avoidable cost per calendar day and CA and CB the incremental costs. Against the update, net benefits are 15D minus CA and 13D minus CB. With the stored dates reproduced, A is financially preferable when CA minus CB is below 2D. At an illustrative D of USD 10,000/day the premium ceiling is USD 20,000. This sensitivity is not a project estimate. A verified budget, earned progress weights, actual cost, crew rates and acceleration quotations are unavailable for tower EVM or a priced implementation decision.</p>")],
+        dict(kind="tower", scenarios=summary, productivity=productivity))
     return len(movement)
 
 if __name__=="__main__":

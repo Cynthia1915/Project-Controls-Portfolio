@@ -2,6 +2,8 @@
 
 [Open the management decision dashboard](Decision-dashboard.html)
 
+The executive dashboard includes reporting-period and work-package selectors, earned value charts, two labeled CPI/SPI forecast variants and a management action register.
+
 **Primavera P6 · Planning & Scheduling · Earned Value Management · Forecasting · Executive Reporting**
 
 > **Management question:** How is project delivery performance changing, what does the latest forecast indicate, and where should management intervene?
