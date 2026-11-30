@@ -1,0 +1,5 @@
+Scenario,Project_ID,Scheduled_Finish,Activities,Relationships,Completed,In_Progress,Not_Started,Nonpositive_Float_Activities,Delay_vs_Baseline_Calendar_Days,Recovery_vs_Update_Calendar_Days
+Baseline,RES-TWR-BL01,2028-05-13 16:00:00,265,362,0,0,265,103,0,
+Update 01,RES-TWR-UPD01,2028-05-31 16:00:00,265,362,7,3,255,100,18,
+Recovery A,RES-TWR-REC-A,2028-05-16 16:00:00,265,362,7,3,255,100,3,15
+Recovery B,RES-TWR-REC-B,2028-05-18 16:00:00,265,363,7,3,255,100,5,13

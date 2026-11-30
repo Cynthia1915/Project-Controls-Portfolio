@@ -1,0 +1,96 @@
+Activity,Description,Cumulative_work_hours,Exported_float_hours
+M-START,Project Commencement,0.0,0
+PRE-020,Permits and authority mobilization approvals,200.0,0
+EXC-010,Site clearing and utility investigation,248.0,0
+EXC-020,Excavation support / shoring installation,408.0,0
+EXC-030,Excavation to basement 1,504.0,0
+EXC-040,Excavation to basement 2 and dewatering,624.0,0
+EXC-050,Formation inspection and soil acceptance,648.0,0
+SUB-010,Blinding concrete and foundation layout,688.0,0
+SUB-020,"Raft reinforcement, embeds and formwork",832.0,0
+SUB-030,Raft pre-pour inspection,848.0,0
+SUB-040,Raft concrete pour and curing / strength release,928.0,0
+B2-010,Basement 2 columns and walls,1000.0,0
+B2-020,Basement 2 slab formwork and reinforcement,1080.0,0
+B2-030,Basement 2 MEP sleeves and pre-pour inspection,1104.0,0
+B2-040,Basement 2 slab pour and strength release,1160.0,0
+B1-010,Basement 1 columns and walls,1232.0,0
+B1-020,Basement 1 slab formwork and reinforcement,1312.0,0
+B1-030,Basement 1 MEP sleeves and pre-pour inspection,1336.0,0
+B1-040,Basement 1 slab pour and strength release,1392.0,0
+GF-010,Ground floor columns and core walls,1440.0,0
+GF-020,Ground floor slab formwork and reinforcement,1488.0,0
+GF-030,Ground floor embedded services / inspection,1504.0,0
+GF-040,Ground floor concrete pour and release,1544.0,0
+S01-010,L01 vertical elements / core,1560.0,0
+S01-020,L01 slab formwork and reinforcement,1576.0,0
+S01-030,L01 MEP embeds and pre-pour inspection,1584.0,0
+S01-040,L01 slab concrete and workface release,1600.0,0
+S02-010,L02 vertical elements / core,1616.0,0
+S02-020,L02 slab formwork and reinforcement,1632.0,0
+S02-030,L02 MEP embeds and pre-pour inspection,1640.0,0
+S02-040,L02 slab concrete and workface release,1656.0,0
+S03-010,L03 vertical elements / core,1672.0,0
+S03-020,L03 slab formwork and reinforcement,1688.0,0
+S03-030,L03 MEP embeds and pre-pour inspection,1696.0,0
+S03-040,L03 slab concrete and workface release,1712.0,0
+S04-010,L04 vertical elements / core,1728.0,0
+S04-020,L04 slab formwork and reinforcement,1744.0,0
+S04-030,L04 MEP embeds and pre-pour inspection,1752.0,0
+S04-040,L04 slab concrete and workface release,1768.0,0
+S05-010,L05 vertical elements / core,1784.0,0
+S05-020,L05 slab formwork and reinforcement,1800.0,0
+S05-030,L05 MEP embeds and pre-pour inspection,1808.0,0
+S05-040,L05 slab concrete and workface release,1824.0,0
+S06-010,L06 vertical elements / core,1840.0,0
+S06-020,L06 slab formwork and reinforcement,1856.0,0
+S06-030,L06 MEP embeds and pre-pour inspection,1864.0,0
+S06-040,L06 slab concrete and workface release,1880.0,0
+S07-010,L07 vertical elements / core,1896.0,0
+S07-020,L07 slab formwork and reinforcement,1912.0,0
+S07-030,L07 MEP embeds and pre-pour inspection,1920.0,0
+S07-040,L07 slab concrete and workface release,1936.0,0
+S08-010,L08 vertical elements / core,1952.0,0
+S08-020,L08 slab formwork and reinforcement,1968.0,0
+S08-030,L08 MEP embeds and pre-pour inspection,1976.0,0
+S08-040,L08 slab concrete and workface release,1992.0,0
+S09-010,L09 vertical elements / core,2008.0,0
+S09-020,L09 slab formwork and reinforcement,2024.0,0
+S09-030,L09 MEP embeds and pre-pour inspection,2032.0,0
+S09-040,L09 slab concrete and workface release,2048.0,0
+S10-010,L10 vertical elements / core,2064.0,0
+S10-020,L10 slab formwork and reinforcement,2080.0,0
+S10-030,L10 MEP embeds and pre-pour inspection,2088.0,0
+S10-040,L10 slab concrete and workface release,2104.0,0
+S11-010,L11 vertical elements / core,2120.0,0
+S11-020,L11 slab formwork and reinforcement,2136.0,0
+S11-030,L11 MEP embeds and pre-pour inspection,2144.0,0
+S11-040,L11 slab concrete and workface release,2160.0,0
+S12-010,L12 vertical elements / core,2176.0,0
+S12-020,L12 slab formwork and reinforcement,2192.0,0
+S12-030,L12 MEP embeds and pre-pour inspection,2200.0,0
+S12-040,L12 slab concrete and workface release,2216.0,0
+S13-010,L13 vertical elements / core,2232.0,0
+S13-020,L13 slab formwork and reinforcement,2248.0,0
+S13-030,L13 MEP embeds and pre-pour inspection,2256.0,0
+S13-040,L13 slab concrete and workface release,2272.0,0
+S14-010,L14 vertical elements / core,2288.0,0
+S14-020,L14 slab formwork and reinforcement,2304.0,0
+S14-030,L14 MEP embeds and pre-pour inspection,2312.0,0
+S14-040,L14 slab concrete and workface release,2328.0,0
+S15-010,L15 vertical elements / core,2344.0,0
+S15-020,L15 slab formwork and reinforcement,2360.0,0
+S15-030,L15 MEP embeds and pre-pour inspection,2368.0,0
+S15-040,L15 slab concrete and workface release,2384.0,0
+ENV-05-010,Facade brackets and substrate L13-L15,2464.0,0
+ENV-05-020,Facade glazing / cladding L13-L15,2584.0,0
+ENV-05-030,Facade sealants and water testing L13-L15,2632.0,0
+L13-A40,L13 tiling and flooring,2728.0,0
+L13-A50,"L13 ceilings, paint and joinery",2824.0,0
+L13-M30,L13 MEP second fix and fixtures,2880.0,0
+L13-A60,L13 final finishes / snagging,2920.0,0
+TST-020,Integrated MEP functional testing,3080.0,0
+TST-030,Fire / life safety integrated test and inspection,3160.0,0
+TST-040,Authority inspections and occupancy approvals,3280.0,0
+TST-050,"Final snag closeout, O&M manuals and training",3400.0,0
+M-HANDOVER,Practical Completion / Handover,3400.0,0
